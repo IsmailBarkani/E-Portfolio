@@ -6,9 +6,7 @@
     <meta name="author" content="Ismail Barkani">
     <meta name="description" content="Ismail Barkani - Senior Site Reliability Engineer based in Grenoble, France. Multi-cloud infrastructure, Kubernetes, Terraform, DevOps and FinOps.">
     <meta name="keywords" content="SRE, Site Reliability Engineer, DevOps, Cloud, AWS, GCP, Azure, Kubernetes, Terraform, Terragrunt, FinOps">
-    <meta name="theme-color" content="#070b14">
 
-    <!-- Social preview -->
     <meta property="og:title" content="Ismail Barkani | Senior Site Reliability Engineer">
     <meta property="og:description" content="Multi-cloud infrastructure, Kubernetes reliability, Infrastructure as Code and FinOps automation.">
     <meta property="og:image" content="images/me_profile.jpg">
@@ -18,593 +16,451 @@
     <link rel="icon" href="images/log.png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
-    <!-- Fonts -->
+    <!-- set the theme before first paint -->
+    <script>
+        (function () {
+            var t;
+            try { t = localStorage.getItem("theme"); } catch (e) {}
+            if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            document.documentElement.setAttribute("data-theme", t);
+        })();
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-
-    <!-- Icons -->
-    <link href="stylesheets/font-awesome.min.css" rel="stylesheet">
-
-    <!-- Styles -->
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
     <link href="stylesheets/portfolio.css" rel="stylesheet">
 </head>
-<body class="is-loading">
+<body>
 
-<div class="ambient" aria-hidden="true"></div>
-<div class="cursor-glow" aria-hidden="true"></div>
-<div id="progress" aria-hidden="true"></div>
-
-<!-- ============ PRELOADER ============ -->
-<div id="loader" aria-hidden="true">
-    <div class="loader-inner">
-        <div class="loader-ring"></div>
-        <div class="loader-name">Ismail Barkani</div>
-        <div class="loader-role">$ booting portfolio...</div>
-    </div>
-</div>
-
-<!-- ============ NAVIGATION ============ -->
+<!-- ============ NAV ============ -->
 <header class="nav">
-    <div class="container">
-        <a href="#home" class="brand" aria-label="Back to top">
-            <span class="brand-mark">IB</span>
-            <span>Ismail Barkani</span>
-        </a>
-        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fa fa-bars"></i></button>
+    <div class="wrap">
+        <a href="#top" class="nav-name">Ismail Barkani</a>
         <nav class="nav-links" aria-label="Main">
             <a href="#about">About</a>
-            <a href="#experience">Experience</a>
+            <a href="#work">Work</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#education">Education</a>
-            <a href="#beyond">Beyond work</a>
-            <a href="#contact" class="nav-cta">Contact</a>
+            <a href="#contact">Contact</a>
         </nav>
+        <span class="clock mono" id="clock" aria-hidden="true">Grenoble</span>
+        <button class="theme-btn" aria-label="Toggle theme"><span></span></button>
+        <button class="menu-btn" aria-expanded="false">Menu</button>
     </div>
 </header>
 
-<main>
+<main id="top">
 
 <!-- ============ HERO ============ -->
-<section id="home" class="hero">
-    <canvas id="network" aria-hidden="true"></canvas>
-    <div class="container">
-        <div class="hero-copy">
-            <div class="status-pill reveal"><span class="pulse"></span> Currently <strong>Senior SRE at Criteo</strong></div>
-            <p class="hero-hello reveal" style="--d:.08s">Hi, I'm</p>
-            <h1 class="reveal" style="--d:.16s">Ismail <span class="grad-text">Barkani</span></h1>
-            <div class="hero-role reveal" style="--d:.24s" aria-label="Senior Site Reliability Engineer">
-                <span class="prompt">&gt;</span><span id="typed"></span><span class="caret"></span>
+<section class="hero">
+    <div class="wrap">
+        <div class="hero-top mono">
+            <span class="status"><span class="dot"></span> Senior SRE at Criteo</span>
+            <span>Grenoble, France · 45.19° N, 5.72° E</span>
+        </div>
+
+        <div class="hero-grid">
+            <div>
+                <h1>
+                    <span class="line"><span>Ismail</span></span>
+                    <span class="line"><span><em>Barkani</em></span></span>
+                </h1>
+                <p class="hero-intro reveal" style="--d:.35s">
+                    Site reliability engineer. I build and run <strong>multi-cloud platforms</strong> across
+                    AWS, GCP, Azure and Nebius, and keep them reliable, automated and within budget.
+                </p>
+                <div class="hero-actions reveal" style="--d:.45s">
+                    <a class="btn" href="i_barkani_resume.pdf" target="_blank" rel="noopener">Resume <span class="arr">↓</span></a>
+                    <a class="link" href="#contact">Get in touch</a>
+                </div>
             </div>
-            <p class="hero-lead reveal" style="--d:.32s">
-                I build and operate reliable, cost-efficient cloud platforms across AWS, GCP, Azure and Nebius,
-                from Infrastructure as Code and production Kubernetes to GPU infrastructure for AI workloads.
-            </p>
-            <div class="hero-actions reveal" style="--d:.4s">
-                <a href="i_barkani_resume.pdf" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa fa-download"></i> Download resume</a>
-                <a href="#contact" class="btn btn-ghost"><i class="fa fa-envelope"></i> Get in touch</a>
+
+            <figure class="photo reveal" style="--d:.2s">
+                <div class="photo-frame">
+                    <img src="images/me_profile.jpg" alt="Ismail Barkani speaking on stage at a cloud native conference">
+                </div>
+                <figcaption class="mono">On stage at a cloud native summit</figcaption>
+            </figure>
+        </div>
+
+        <!-- career shown as a status-page uptime strip -->
+        <div class="uptime">
+            <div class="uptime-head mono">
+                <span class="title">Career uptime</span>
+                <span>one bar = one month</span>
             </div>
-            <div class="hero-meta reveal" style="--d:.48s">
-                <span><i class="fa fa-map-marker"></i> Grenoble, France</span>
-                <span><i class="fa fa-envelope"></i> barkaniismail1@gmail.com</span>
-                <span><i class="fa fa-phone"></i> +33 6 98 61 75 77</span>
-            </div>
-            <div class="socials reveal" style="--d:.56s">
-                <a href="https://www.linkedin.com/in/ismail-barkani" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
-                <a href="https://github.com/IsmailBarkani" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github"></i></a>
-                <a href="https://medium.com/@barkaniismail1_56446" target="_blank" rel="noopener" aria-label="Medium"><i class="fa fa-medium"></i></a>
-                <a href="https://twitter.com/IsmailBarkani" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+            <div class="bars" id="bars" role="img" aria-label="Career timeline from March 2021 to today: graduation project, master's degree, DevOps Engineer at Eviden, Senior SRE at Criteo"></div>
+            <div class="uptime-foot mono">
+                <div class="legend">
+                    <span><b class="p-grad"></b>Graduation project</span>
+                    <span><b class="p-study"></b>Master</span>
+                    <span><b class="p-eviden"></b>Eviden</span>
+                    <span><b class="p-criteo"></b>Criteo</span>
+                </div>
+                <span id="bar-info" aria-live="polite"></span>
             </div>
         </div>
 
-        <div class="portrait reveal zoom" style="--d:.3s">
-            <div class="portrait-ring blur" aria-hidden="true"></div>
-            <div class="portrait-ring" aria-hidden="true"></div>
-            <div class="portrait-img">
-                <img src="images/me_profile.jpg" alt="Ismail Barkani speaking at a cloud native conference">
-            </div>
-            <div class="float-badge b1"><i class="fa fa-cloud"></i><div>Multi-cloud<small>AWS · GCP · Azure · Nebius</small></div></div>
-            <div class="float-badge b2"><i class="fa fa-certificate"></i><div>AWS Certified<small>3 certifications</small></div></div>
+        <div class="facts">
+            <div class="fact reveal"><strong>4+</strong><span class="mono">years in DevOps &amp; SRE</span></div>
+            <div class="fact reveal" style="--d:.08s"><strong>4</strong><span class="mono">cloud providers in production</span></div>
+            <div class="fact reveal" style="--d:.16s"><strong>4</strong><span class="mono">professional certifications</span></div>
         </div>
     </div>
-    <a href="#about" class="scroll-hint" aria-label="Scroll down"></a>
 </section>
-
-<!-- ============ STATS ============ -->
-<div class="stats">
-    <div class="container">
-        <div class="stats-grid reveal">
-            <div class="stat"><div class="stat-value grad-text" data-count="4" data-suffix="+">0</div><div class="stat-label">Years in DevOps &amp; SRE</div></div>
-            <div class="stat"><div class="stat-value grad-text" data-count="4">0</div><div class="stat-label">Cloud providers in production</div></div>
-            <div class="stat"><div class="stat-value grad-text" data-count="4">0</div><div class="stat-label">Professional certifications</div></div>
-        </div>
-    </div>
-</div>
 
 <!-- ============ ABOUT ============ -->
 <section id="about" class="section">
-    <div class="container">
-        <div class="section-head reveal">
-            <span class="eyebrow">01 · About me</span>
-            <h2>Reliable infrastructure, <span class="grad-text">automated end to end.</span></h2>
-        </div>
-
-        <div class="about-grid">
-            <div class="about-text reveal from-left">
+    <div class="wrap grid">
+        <div class="label mono"><b>01</b> — About</div>
+        <div>
+            <h2 class="reveal">Reliable infrastructure, <em>automated</em> end to end.</h2>
+            <div class="prose reveal">
                 <p>
-                    I'm a <strong>Senior Site Reliability Engineer at Criteo</strong> in Grenoble. I combine infrastructure engineering,
-                    automation and software development to deliver scalable, production-grade systems that stay reliable and cost-efficient.
+                    I'm a <strong>Senior Site Reliability Engineer at Criteo</strong>. I combine infrastructure engineering,
+                    automation and software development to deliver production-grade systems that stay reliable and cost-efficient.
                 </p>
                 <p>
-                    Before Criteo, I spent more than three years as a <strong>DevOps Engineer at Eviden</strong>, designing serverless
-                    microservices on AWS, implementing GitOps workflows, and building a CloudWatch-based alerting system that
-                    <strong>reduced incident response times by 60%</strong>.
+                    Before that, I spent three and a half years as a <strong>DevOps Engineer at Eviden</strong>, designing serverless
+                    microservices on AWS, implementing GitOps workflows and building the alerting that reduced incident
+                    response times by 60%.
                 </p>
                 <p>
-                    I've always been passionate about computer science and mathematics. After a bachelor's degree in mathematical sciences
-                    with high honors, I studied software engineering at <strong>ENSIAS</strong> (Morocco), then joined
-                    <strong>Grenoble INP - ENSIMAG</strong> through a dual-degree program, earning an engineering degree and a Master 2 (MoSIG).
+                    I studied software engineering at <strong>ENSIAS</strong> in Rabat, then joined <strong>Grenoble INP - ENSIMAG</strong>
+                    through a dual-degree program. I'm always keen to learn, share what I know and take on new challenges.
                 </p>
-                <p>
-                    I'm always motivated to learn, share my knowledge and take on new challenges, and I'm open to opportunities
-                    to innovate, collaborate and contribute to ambitious projects.
-                </p>
-                <div class="about-extra">
-                    <span class="chip"><i class="fa fa-language"></i> Arabic · French · English</span>
-                    <span class="chip"><i class="fa fa-trophy"></i> Hult Prize, Head of Technical Unit</span>
-                </div>
             </div>
 
-            <div class="focus-grid" data-stagger="0.08">
-                <div class="card focus">
-                    <div class="icon-box"><i class="fa fa-cloud"></i></div>
-                    <h3>Multi-cloud infrastructure</h3>
-                    <p>AWS, GCP, Azure and Nebius, including cloud networking and interconnects.</p>
-                </div>
-                <div class="card focus">
-                    <div class="icon-box"><i class="fa fa-code"></i></div>
-                    <h3>Infrastructure as Code</h3>
-                    <p>Reusable Terraform and Terragrunt modules and automated provisioning workflows.</p>
-                </div>
-                <div class="card focus">
-                    <div class="icon-box"><i class="fa fa-heartbeat"></i></div>
-                    <h3>Reliability</h3>
-                    <p>Production Kubernetes reliability, SLOs, SLIs and incident management.</p>
-                </div>
-                <div class="card focus">
-                    <div class="icon-box"><i class="fa fa-bolt"></i></div>
-                    <h3>AI &amp; GPU infrastructure</h3>
-                    <p>GPU infrastructure supporting internal AI and LLM workloads.</p>
-                </div>
-                <div class="card focus wide">
-                    <div class="icon-box"><i class="fa fa-line-chart"></i></div>
-                    <h3>Cloud FinOps</h3>
-                    <p>Automation and internal cost-management tooling, including budget monitoring for multi-cloud projects.</p>
-                </div>
-            </div>
+            <ul class="now reveal">
+                <li><span class="k mono">Multi-cloud</span><span class="v">AWS, GCP, Azure and Nebius, including cloud networking and interconnects.</span></li>
+                <li><span class="k mono">Infrastructure as Code</span><span class="v">Reusable Terraform and Terragrunt modules, automated provisioning.</span></li>
+                <li><span class="k mono">Reliability</span><span class="v">Production Kubernetes, SLOs, SLIs and incident management.</span></li>
+                <li><span class="k mono">AI infrastructure</span><span class="v">GPU infrastructure for internal AI and LLM workloads.</span></li>
+                <li><span class="k mono">FinOps</span><span class="v">Cost-management tooling and budget monitoring for multi-cloud projects.</span></li>
+            </ul>
         </div>
     </div>
 </section>
 
-<!-- ============ EXPERIENCE ============ -->
-<section id="experience" class="section">
-    <div class="container">
-        <div class="section-head reveal">
-            <span class="eyebrow">02 · Experience</span>
-            <h2>Where I've <span class="grad-text">worked</span></h2>
-        </div>
+<!-- ============ WORK ============ -->
+<section id="work" class="section">
+    <div class="wrap grid">
+        <div class="label mono"><b>02</b> — Work</div>
+        <div>
+            <h2 class="reveal">Where I've <em>worked</em>.</h2>
 
-        <div class="timeline">
-            <article class="tl-item current reveal from-right">
-                <span class="tl-dot"></span>
-                <div class="card tl-card no-lift">
-                    <div class="tl-head">
-                        <h3>Senior Site Reliability Engineer <span class="at">@</span> <span class="company">Criteo</span></h3>
-                        <span class="tl-date">Sep 2025 — Present</span>
+            <div class="jobs">
+                <article class="job reveal">
+                    <div class="when mono">
+                        Sep 2025 — Present
+                        <span class="now-tag"><span class="dot"></span>current</span>
                     </div>
-                    <div class="tl-sub"><span><i class="fa fa-map-marker"></i> Grenoble, France</span><span class="badge-now"><span class="pulse"></span> Current role</span></div>
-                    <ul class="tl-list">
-                        <li><strong>Multi-cloud infrastructure engineering</strong> across AWS, GCP, Azure and Nebius.</li>
-                        <li>Develop and maintain reusable <strong>Infrastructure as Code</strong> modules and automated provisioning workflows using Terraform and Terragrunt.</li>
-                        <li>Cloud networking and interconnects.</li>
-                        <li>Production <strong>Kubernetes</strong> cluster reliability and infrastructure support.</li>
-                        <li>Support <strong>GPU infrastructure</strong> for internal AI and LLM workloads.</li>
-                        <li>Build <strong>FinOps automation</strong> and internal cost-management tooling, including budget monitoring for multi-cloud projects.</li>
-                    </ul>
-                    <div class="tags"><span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">Azure</span><span class="tag">Nebius</span><span class="tag">Terraform</span><span class="tag">Terragrunt</span><span class="tag">Kubernetes</span><span class="tag">FinOps</span></div>
-                </div>
-            </article>
-
-            <article class="tl-item reveal from-right">
-                <span class="tl-dot"></span>
-                <div class="card tl-card no-lift">
-                    <div class="tl-head">
-                        <h3>DevOps Engineer <span class="at">@</span> <span class="company">Eviden</span></h3>
-                        <span class="tl-date">Mar 2022 — Sep 2025</span>
+                    <div>
+                        <h3>Senior Site Reliability Engineer <span class="at">at</span> Criteo</h3>
+                        <div class="where mono">Grenoble, France</div>
+                        <ul>
+                            <li><strong>Multi-cloud infrastructure engineering</strong> across AWS, GCP, Azure and Nebius.</li>
+                            <li>Develop and maintain reusable <strong>Infrastructure as Code</strong> modules and automated provisioning workflows with Terraform and Terragrunt.</li>
+                            <li>Cloud networking and interconnects.</li>
+                            <li>Production <strong>Kubernetes</strong> cluster reliability and infrastructure support.</li>
+                            <li>Support <strong>GPU infrastructure</strong> for internal AI and LLM workloads.</li>
+                            <li>Build <strong>FinOps automation</strong> and internal cost-management tooling, including budget monitoring for multi-cloud projects.</li>
+                        </ul>
+                        <div class="stack mono"><span>AWS</span><span>GCP</span><span>Azure</span><span>Nebius</span><span>Terraform</span><span>Terragrunt</span><span>Kubernetes</span></div>
                     </div>
-                    <div class="tl-sub"><span><i class="fa fa-map-marker"></i> Grenoble, France</span></div>
-                    <ul class="tl-list">
-                        <li>Designed and developed a scalable <strong>microservices architecture</strong> using a serverless structure.</li>
-                        <li>Automated infrastructure provisioning and configuration management with IaC technologies.</li>
-                        <li>Implemented a <strong>GitOps workflow</strong> using GitHub Actions, CloudFormation and Ansible.</li>
-                        <li>Developed a CloudWatch-based alerting system, <strong>reducing incident response times by 60%</strong>.</li>
-                        <li>Automated non-regression testing and reporting, <strong>cutting bug detection time by 30%</strong>.</li>
-                        <li>Automated regular operational tasks with custom Python and Bash scripts.</li>
-                        <li>Level 3 support.</li>
-                    </ul>
-                    <div class="tags"><span class="tag">AWS</span><span class="tag">Serverless</span><span class="tag">CloudFormation</span><span class="tag">GitHub Actions</span><span class="tag">Ansible</span><span class="tag">CloudWatch</span><span class="tag">Python</span><span class="tag">Bash</span></div>
-                </div>
-            </article>
+                </article>
 
-            <article class="tl-item reveal from-right">
-                <span class="tl-dot"></span>
-                <div class="card tl-card no-lift">
-                    <div class="tl-head">
-                        <h3>Graduation Project, Cloud &amp; DevOps Engineer <span class="at">@</span> <span class="company">Eviden</span></h3>
-                        <span class="tl-date">Mar 2021 — Sep 2021</span>
+                <article class="job reveal">
+                    <div class="when mono">Mar 2022 — Sep 2025</div>
+                    <div>
+                        <h3>DevOps Engineer <span class="at">at</span> Eviden</h3>
+                        <div class="where mono">Grenoble, France</div>
+                        <ul>
+                            <li>Designed and developed a scalable <strong>microservices architecture</strong> using a serverless structure.</li>
+                            <li>Automated infrastructure provisioning and configuration management with IaC technologies.</li>
+                            <li>Implemented a <strong>GitOps workflow</strong> using GitHub Actions, CloudFormation and Ansible.</li>
+                            <li>Developed a CloudWatch-based alerting system, <strong>reducing incident response times by 60%</strong>.</li>
+                            <li>Automated non-regression testing and reporting, <strong>cutting bug detection time by 30%</strong>.</li>
+                            <li>Automated regular operational tasks with custom Python and Bash scripts.</li>
+                            <li>Level 3 support.</li>
+                        </ul>
+                        <div class="stack mono"><span>AWS Serverless</span><span>CloudFormation</span><span>GitHub Actions</span><span>Ansible</span><span>CloudWatch</span><span>Python</span><span>Bash</span></div>
                     </div>
-                    <div class="tl-sub"><span><i class="fa fa-map-marker"></i> Grenoble, France</span></div>
-                    <p class="tl-summary">Transforming a monolithic application into a serverless microservices architecture.</p>
-                    <ul class="tl-list">
-                        <li>Analyzed the monolithic architecture and identified coupling between services.</li>
-                        <li>Enhanced the communication protocol between services for a seamless migration.</li>
-                        <li>Reduced infrastructure dependencies by implementing a serverless approach.</li>
-                        <li>Implemented CI/CD pipelines to deploy all the microservices.</li>
-                    </ul>
-                    <div class="tags"><span class="tag">Git</span><span class="tag">Java</span><span class="tag">Python</span><span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">CloudFormation</span><span class="tag">DynamoDB</span><span class="tag">AWS Serverless</span></div>
-                </div>
-            </article>
+                </article>
 
-
+                <article class="job reveal">
+                    <div class="when mono">Mar 2021 — Sep 2021</div>
+                    <div>
+                        <h3>Graduation project, Cloud &amp; DevOps Engineer <span class="at">at</span> Eviden</h3>
+                        <div class="where mono">Grenoble, France</div>
+                        <p class="summary">Transforming a monolithic application into a serverless microservices architecture.</p>
+                        <ul>
+                            <li>Analyzed the monolithic architecture and identified coupling between services.</li>
+                            <li>Enhanced the communication protocol between services for a seamless migration.</li>
+                            <li>Reduced infrastructure dependencies by implementing a serverless approach.</li>
+                            <li>Implemented CI/CD pipelines to deploy all the microservices.</li>
+                        </ul>
+                        <div class="stack mono"><span>Java</span><span>Python</span><span>Docker</span><span>Jenkins</span><span>CloudFormation</span><span>DynamoDB</span></div>
+                    </div>
+                </article>
+            </div>
         </div>
     </div>
 </section>
 
 <!-- ============ SKILLS ============ -->
 <section id="skills" class="section">
-    <div class="container">
-        <div class="section-head center reveal">
-            <span class="eyebrow">03 · Skills</span>
-            <h2>My <span class="grad-text">toolbox</span></h2>
-            <p>The technologies and practices I use day to day to build, run and optimize cloud platforms.</p>
-        </div>
-
-        <div class="skills-grid" data-stagger="0.06">
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-cloud"></i></div><h3>Cloud Platforms</h3></div>
-                <div class="tags"><span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">Azure</span><span class="tag">Nebius</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-code"></i></div><h3>Infrastructure as Code</h3></div>
-                <div class="tags"><span class="tag">Terraform</span><span class="tag">Terragrunt</span><span class="tag">CloudFormation</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-cubes"></i></div><h3>Containers &amp; Orchestration</h3></div>
-                <div class="tags"><span class="tag">Kubernetes</span><span class="tag">Docker</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-heartbeat"></i></div><h3>SRE &amp; Observability</h3></div>
-                <div class="tags"><span class="tag">SLOs</span><span class="tag">SLIs</span><span class="tag">Incident Management</span><span class="tag">CloudWatch</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-code-fork"></i></div><h3>CI/CD &amp; Automation</h3></div>
-                <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">Git</span><span class="tag">GitOps</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-bolt"></i></div><h3>AI &amp; GPU Infrastructure</h3></div>
-                <div class="tags"><span class="tag">Strands Agents</span><span class="tag">GPU Provisioning</span><span class="tag">Bedrock AgentCore</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-line-chart"></i></div><h3>Cloud FinOps</h3></div>
-                <div class="tags"><span class="tag">Spend Alerting</span><span class="tag">Cost Optimization</span><span class="tag">Budget Monitoring</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-sitemap"></i></div><h3>Cloud Networking</h3></div>
-                <div class="tags"><span class="tag">Cloud Interconnects</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-cogs"></i></div><h3>Configuration Management</h3></div>
-                <div class="tags"><span class="tag">Ansible</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-terminal"></i></div><h3>Programming &amp; Scripting</h3></div>
-                <div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">Bash</span><span class="tag">PowerShell</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-linux"></i></div><h3>Operating Systems</h3></div>
-                <div class="tags"><span class="tag">Linux</span></div>
-            </div>
-            <div class="card skill-card">
-                <div class="head"><div class="icon-box"><i class="fa fa-certificate"></i></div><h3>Certified</h3></div>
-                <div class="tags"><span class="tag">AWS Solutions Architect</span><span class="tag">AWS Developer</span><span class="tag">Scrum (SFPC)</span></div>
-            </div>
+    <div class="wrap grid">
+        <div class="label mono"><b>03</b> — Skills</div>
+        <div>
+            <h2 class="reveal">The <em>toolbox</em>.</h2>
+            <dl class="skills reveal">
+                <div class="skill"><dt class="mono">Cloud</dt><dd>AWS, GCP, Azure, Nebius</dd></div>
+                <div class="skill"><dt class="mono">Infrastructure as Code</dt><dd>Terraform, Terragrunt, CloudFormation</dd></div>
+                <div class="skill"><dt class="mono">Containers</dt><dd>Kubernetes, Docker</dd></div>
+                <div class="skill"><dt class="mono">SRE &amp; Observability</dt><dd>SLOs, SLIs, incident management</dd></div>
+                <div class="skill"><dt class="mono">CI/CD</dt><dd>GitHub Actions, Jenkins, Git</dd></div>
+                <div class="skill"><dt class="mono">AI &amp; GPU</dt><dd>Strands Agents, GPU provisioning</dd></div>
+                <div class="skill"><dt class="mono">FinOps</dt><dd>Spend alerting, cost optimization</dd></div>
+                <div class="skill"><dt class="mono">Networking</dt><dd>Cloud interconnects</dd></div>
+                <div class="skill"><dt class="mono">Configuration</dt><dd>Ansible</dd></div>
+                <div class="skill"><dt class="mono">Languages</dt><dd>Python, Java, Bash, PowerShell</dd></div>
+                <div class="skill"><dt class="mono">Systems</dt><dd>Linux</dd></div>
+            </dl>
         </div>
     </div>
 </section>
 
 <!-- ============ PROJECTS ============ -->
 <section id="projects" class="section">
-    <div class="container">
-        <div class="section-head reveal">
-            <span class="eyebrow">04 · Personal projects</span>
-            <h2>Things I've <span class="grad-text">built</span></h2>
-            <p>Side projects where I explore AI agents, serverless delivery and distributed systems.</p>
-        </div>
+    <div class="wrap grid">
+        <div class="label mono"><b>04</b> — Projects</div>
+        <div>
+            <h2 class="reveal">Things I've <em>built</em> on the side.</h2>
 
-        <div class="projects-grid" data-stagger="0.08">
-            <article class="card project featured">
-                <div class="project-media">
-                    <span class="project-label">Latest</span>
-                    <img src="images/1.jpg" alt="" loading="lazy">
-                </div>
-                <div class="project-body">
-                    <h3>AI Agent Builder &amp; Provisioning Platform</h3>
-                    <p>A platform to create, configure, provision and orchestrate AI agents, built on Strands Agents and Amazon Bedrock AgentCore and exposed through REST APIs.</p>
-                    <div class="tags"><span class="tag">Python</span><span class="tag">Strands Agents</span><span class="tag">Bedrock AgentCore</span><span class="tag">AWS</span><span class="tag">LLM APIs</span><span class="tag">Docker</span></div>
-                    <span class="project-link private"><i class="fa fa-lock"></i> Private project</span>
-                </div>
-            </article>
+            <div class="projects">
+                <article class="project reveal" data-img="images/1.jpg">
+                    <span class="n mono">01</span>
+                    <div>
+                        <h3>AI Agent Builder &amp; Provisioning Platform</h3>
+                        <p>A platform to create, configure, provision and orchestrate AI agents, exposed through REST APIs.</p>
+                        <div class="stack mono"><span>Python</span><span>Strands Agents</span><span>Bedrock AgentCore</span><span>AWS</span><span>Docker</span></div>
+                    </div>
+                    <span class="go mono">private</span>
+                </article>
 
-            <article class="card project">
-                <div class="project-media"><img src="images/2.jpg" alt="" loading="lazy"></div>
-                <div class="project-body">
-                    <h3>Automating CI/CD for Serverless Applications</h3>
-                    <p>End-to-end CI/CD automation for serverless applications using AWS native developer tools.</p>
-                    <div class="tags"><span class="tag">CloudFormation</span><span class="tag">CodeBuild</span><span class="tag">CodePipeline</span><span class="tag">Docker</span></div>
-                    <span class="project-link private"><i class="fa fa-lock"></i> Private project</span>
-                </div>
-            </article>
+                <article class="project reveal" data-img="images/2.jpg">
+                    <span class="n mono">02</span>
+                    <div>
+                        <h3>Automating CI/CD for Serverless Applications</h3>
+                        <p>End-to-end delivery pipelines for serverless applications using AWS native developer tools.</p>
+                        <div class="stack mono"><span>CloudFormation</span><span>CodeBuild</span><span>CodePipeline</span><span>Docker</span></div>
+                    </div>
+                    <span class="go mono">private</span>
+                </article>
 
-            <article class="card project">
-                <div class="project-media"><img src="images/actions.png" alt="" loading="lazy"></div>
-                <div class="project-body">
-                    <h3>Serverless ReviewApp Using Actions</h3>
-                    <p>GitHub Actions workflows that deploy an independent serverless review environment for every pull request.</p>
-                    <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">CloudFormation</span><span class="tag">Lambda</span><span class="tag">API Gateway</span></div>
-                    <a class="project-link" href="https://github.com/IsmailBarkani/Serverless-ReviewApp-Using-Actions" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
-                </div>
-            </article>
+                <article class="project reveal" data-img="images/actions.png">
+                    <span class="n mono">03</span>
+                    <div>
+                        <h3>Serverless ReviewApp Using Actions</h3>
+                        <p>GitHub Actions workflows that deploy an independent serverless review environment for every pull request.</p>
+                        <div class="stack mono"><span>GitHub Actions</span><span>CloudFormation</span><span>Lambda</span><span>API Gateway</span></div>
+                    </div>
+                    <a class="go mono" href="https://github.com/IsmailBarkani/Serverless-ReviewApp-Using-Actions" target="_blank" rel="noopener">source ↗</a>
+                </article>
 
-            <article class="card project">
-                <div class="project-media"><img src="images/terraform.png" alt="" loading="lazy"></div>
-                <div class="project-body">
-                    <h3>Modeling &amp; Provisioning AWS Application Resources</h3>
-                    <p>Terraform use cases for modeling and provisioning containerized applications and their AWS resources.</p>
-                    <div class="tags"><span class="tag">Terraform</span><span class="tag">Docker</span><span class="tag">ALB</span><span class="tag">ECS</span><span class="tag">ECR</span><span class="tag">RDS</span><span class="tag">EBS</span></div>
-                    <a class="project-link" href="https://github.com/IsmailBarkani/Terraform-with-AWS-examples-of-use" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
-                </div>
-            </article>
+                <article class="project reveal" data-img="images/terraform.png">
+                    <span class="n mono">04</span>
+                    <div>
+                        <h3>Modeling &amp; Provisioning AWS Application Resources</h3>
+                        <p>Terraform use cases for provisioning containerized applications and their AWS resources.</p>
+                        <div class="stack mono"><span>Terraform</span><span>Docker</span><span>ALB</span><span>ECS</span><span>ECR</span><span>RDS</span></div>
+                    </div>
+                    <a class="go mono" href="https://github.com/IsmailBarkani/Terraform-with-AWS-examples-of-use" target="_blank" rel="noopener">source ↗</a>
+                </article>
 
-            <article class="card project">
-                <div class="project-media art" aria-hidden="true"><i class="fa fa-database"></i></div>
-                <div class="project-body">
-                    <h3>Distributed Systems for Data Processing (IMDb API)</h3>
-                    <p>A distributed data processing platform for the IMDb dataset with Kafka, Spark and Cassandra on Kubernetes, provisioned on AWS with Terraform.</p>
-                    <div class="tags"><span class="tag">Terraform</span><span class="tag">Kubernetes</span><span class="tag">Kafka</span><span class="tag">Spark</span><span class="tag">Cassandra</span><span class="tag">EC2 / ELB / ASG</span></div>
-                    <a class="project-link" href="https://github.com/IsmailBarkani" target="_blank" rel="noopener"><i class="fa fa-github"></i> View on GitHub <i class="fa fa-arrow-right"></i></a>
-                </div>
-            </article>
+                <article class="project reveal">
+                    <span class="n mono">05</span>
+                    <div>
+                        <h3>Distributed Systems for Data Processing (IMDb API)</h3>
+                        <p>Distributed processing of the IMDb dataset with Kafka, Spark and Cassandra on Kubernetes, provisioned on AWS with Terraform.</p>
+                        <div class="stack mono"><span>Terraform</span><span>Kubernetes</span><span>Kafka</span><span>Spark</span><span>Cassandra</span></div>
+                    </div>
+                    <a class="go mono" href="https://github.com/IsmailBarkani" target="_blank" rel="noopener">github ↗</a>
+                </article>
 
+                <!-- earlier projects -->
+                <article class="project extra" data-img="images/k.png">
+                    <span class="n mono">06</span>
+                    <div>
+                        <h3>Kubernetes on AWS, the Hard Way</h3>
+                        <p>Provisioning Kubernetes clusters on AWS from scratch with Terraform.</p>
+                        <div class="stack mono"><span>Kubernetes</span><span>Terraform</span><span>AWS</span></div>
+                    </div>
+                    <a class="go mono" href="https://github.com/IsmailBarkani/kubernetes-on-AWS-HardWay" target="_blank" rel="noopener">source ↗</a>
+                </article>
 
-            <!-- Earlier projects (shown with "Show more") -->
-            <article class="card project extra">
-                <div class="project-media"><img src="images/k.png" alt="" loading="lazy"></div>
-                <div class="project-body">
-                    <h3>Kubernetes on AWS, the Hard Way</h3>
-                    <p>Provisioning Kubernetes clusters on AWS from scratch with Terraform.</p>
-                    <div class="tags"><span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">AWS</span></div>
-                    <a class="project-link" href="https://github.com/IsmailBarkani/kubernetes-on-AWS-HardWay" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
-                </div>
-            </article>
+                <article class="project extra" data-img="images/p2.JPG">
+                    <span class="n mono">07</span>
+                    <div>
+                        <h3>LogimaStore</h3>
+                        <p>An e-commerce web application built with the Spring ecosystem.</p>
+                        <div class="stack mono"><span>Spring Boot</span><span>Spring Security</span><span>JUnit</span></div>
+                    </div>
+                    <a class="go mono" href="https://github.com/IsmailBarkani/LogimaStore-Projet_Spring" target="_blank" rel="noopener">source ↗</a>
+                </article>
 
-            <article class="card project extra">
-                <div class="project-media"><img src="images/p2.JPG" alt="" loading="lazy"></div>
-                <div class="project-body">
-                    <h3>LogimaStore</h3>
-                    <p>Design and development of an e-commerce web application.</p>
-                    <div class="tags"><span class="tag">Spring Boot</span><span class="tag">Spring Data</span><span class="tag">Spring Security</span><span class="tag">JUnit</span></div>
-                    <a class="project-link" href="https://github.com/IsmailBarkani/LogimaStore-Projet_Spring" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
-                </div>
-            </article>
+                <article class="project extra" data-img="images/p1.JPG">
+                    <span class="n mono">08</span>
+                    <div>
+                        <h3>Wasselni</h3>
+                        <p>A carpooling platform connecting drivers who have free seats with passengers going the same way.</p>
+                        <div class="stack mono"><span>Java EE</span><span>JavaScript</span><span>Bootstrap</span></div>
+                    </div>
+                    <a class="go mono" href="https://github.com/ENSIAS-MEH/Wasselni--Platforme-de-covoiturage-JEE-" target="_blank" rel="noopener">source ↗</a>
+                </article>
 
-            <article class="card project extra">
-                <div class="project-media"><img src="images/p1.JPG" alt="" loading="lazy"></div>
-                <div class="project-body">
-                    <h3>Wasselni</h3>
-                    <p>A carpooling platform connecting drivers who have free seats with passengers going the same way.</p>
-                    <div class="tags"><span class="tag">Java EE</span><span class="tag">HTML5</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span></div>
-                    <a class="project-link" href="https://github.com/ENSIAS-MEH/Wasselni--Platforme-de-covoiturage-JEE-" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
-                </div>
-            </article>
+                <article class="project extra" data-img="images/p3.JPG">
+                    <span class="n mono">09</span>
+                    <div>
+                        <h3>Library Management</h3>
+                        <p>Desktop application for managing the ENSIAS library.</p>
+                        <div class="stack mono"><span>Java</span><span>JavaFX</span><span>MySQL</span></div>
+                    </div>
+                    <a class="go mono" href="https://github.com/IsmailBarkani/Gestion-d-une-bibliotheque" target="_blank" rel="noopener">source ↗</a>
+                </article>
 
-            <article class="card project extra">
-                <div class="project-media"><img src="images/p3.JPG" alt="" loading="lazy"></div>
-                <div class="project-body">
-                    <h3>Library Management</h3>
-                    <p>Desktop application for managing the ENSIAS library.</p>
-                    <div class="tags"><span class="tag">Java</span><span class="tag">JavaFX</span><span class="tag">JDBC</span><span class="tag">MySQL</span></div>
-                    <a class="project-link" href="https://github.com/IsmailBarkani/Gestion-d-une-bibliotheque" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
-                </div>
-            </article>
+                <article class="project extra" data-img="images/p4.png">
+                    <span class="n mono">10</span>
+                    <div>
+                        <h3>Sudoku for Kids</h3>
+                        <p>A simplified four-region Sudoku game designed for children.</p>
+                        <div class="stack mono"><span>C</span><span>GTK+</span></div>
+                    </div>
+                    <a class="go mono" href="https://github.com/IsmailBarkani/Sudoku-pour-enfants" target="_blank" rel="noopener">source ↗</a>
+                </article>
+            </div>
 
-            <article class="card project extra">
-                <div class="project-media"><img src="images/p4.png" alt="" loading="lazy"></div>
-                <div class="project-body">
-                    <h3>Sudoku for Kids</h3>
-                    <p>A simplified four-region Sudoku game designed for children.</p>
-                    <div class="tags"><span class="tag">C</span><span class="tag">GTK+</span><span class="tag">Photoshop</span></div>
-                    <a class="project-link" href="https://github.com/IsmailBarkani/Sudoku-pour-enfants" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
-                </div>
-            </article>
-        </div>
-
-        <div class="more-toggle reveal">
-            <button id="more-projects" class="btn btn-ghost">Show more projects <i class="fa fa-angle-down"></i></button>
+            <button class="more mono" id="more-projects" aria-expanded="false">+ Show earlier projects</button>
         </div>
     </div>
 </section>
 
-<!-- ============ EDUCATION & CERTIFICATIONS ============ -->
+<!-- ============ EDUCATION ============ -->
 <section id="education" class="section">
-    <div class="container">
-        <div class="section-head reveal">
-            <span class="eyebrow">05 · Education</span>
-            <h2>Education &amp; <span class="grad-text">certifications</span></h2>
-        </div>
+    <div class="wrap grid">
+        <div class="label mono"><b>05</b> — Education</div>
+        <div>
+            <h2 class="reveal">Education &amp; <em>certifications</em>.</h2>
 
-        <div class="edu-layout">
-            <div class="edu-list" data-stagger="0.08">
-                <div class="card edu">
-                    <div class="icon-box"><i class="fa fa-graduation-cap"></i></div>
-                    <div>
-                        <h3>Master 2: Advanced Information Systems and Software Engineering (MoSIG)</h3>
-                        <div class="school">Grenoble INP - ENSIMAG</div>
-                        <div class="meta">2021 — 2022 · Grenoble, France</div>
-                    </div>
+            <div class="two-col">
+                <div class="reveal">
+                    <div class="sub mono">Degrees</div>
+                    <ul class="rows">
+                        <li><div class="item">
+                            <h3>Master 2, Advanced Information Systems and Software Engineering (MoSIG)</h3>
+                            <div class="meta mono">Grenoble INP - ENSIMAG · 2021 — 2022</div>
+                        </div></li>
+                        <li><div class="item">
+                            <h3>Engineering degree, Information Systems Engineering</h3>
+                            <div class="meta mono">Grenoble INP - ENSIMAG · 2020 — 2022</div>
+                            <p>Dual-degree program with ENSIAS.</p>
+                        </div></li>
+                        <li><div class="item">
+                            <h3>Engineering degree, Software Engineering</h3>
+                            <div class="meta mono">ENSIAS, Rabat · 2018 — 2020</div>
+                            <p>High honors, top of the class.</p>
+                        </div></li>
+                        <li><div class="item">
+                            <h3>Bachelor's degree, Mathematical Sciences and Applications</h3>
+                            <div class="meta mono">Faculty of Sciences, Oujda · 2016 — 2017</div>
+                            <p>High honors, top of the class.</p>
+                        </div></li>
+                    </ul>
                 </div>
-                <div class="card edu">
-                    <div class="icon-box"><i class="fa fa-graduation-cap"></i></div>
-                    <div>
-                        <h3>Engineering Degree: Information Systems Engineering</h3>
-                        <div class="school">Grenoble INP - ENSIMAG</div>
-                        <div class="meta">2020 — 2022 · Grenoble, France</div>
-                        <p>Dual-degree program with ENSIAS.</p>
+
+                <div class="reveal" style="--d:.1s">
+                    <div class="sub mono">Certifications</div>
+                    <ul class="rows">
+                        <li><a class="item" href="https://www.credly.com/badges/db944956-17a4-4ac9-a585-ff1e9dc377e7/public_url" target="_blank" rel="noopener">
+                            <div><h3>AWS Certified Solutions Architect – Associate</h3><div class="meta mono">Amazon Web Services</div></div><span class="arr">↗</span>
+                        </a></li>
+                        <li><a class="item" href="https://www.credly.com/badges/acd3b021-943e-46c1-b23a-2e109614621c/public_url" target="_blank" rel="noopener">
+                            <div><h3>AWS Certified Developer – Associate</h3><div class="meta mono">Amazon Web Services</div></div><span class="arr">↗</span>
+                        </a></li>
+                        <li><a class="item" href="https://www.credly.com/badges/df574de3-71af-41e6-b8e6-f13d1d486213/public_url" target="_blank" rel="noopener">
+                            <div><h3>AWS Certified Cloud Practitioner</h3><div class="meta mono">Amazon Web Services</div></div><span class="arr">↗</span>
+                        </a></li>
+                        <li><a class="item" href="https://www.credly.com/badges/50be2ff1-38bc-4c83-b792-7b17332b605a/public_url" target="_blank" rel="noopener">
+                            <div><h3>Scrum Foundation Professional Certificate</h3><div class="meta mono">CertiProf</div></div><span class="arr">↗</span>
+                        </a></li>
+                    </ul>
+
+                    <div class="langs">
+                        <div class="sub mono">Languages</div>
+                        <p>Arabic (native), French and English (proficient).</p>
                     </div>
-                </div>
-                <div class="card edu">
-                    <div class="icon-box"><i class="fa fa-graduation-cap"></i></div>
-                    <div>
-                        <h3>Engineering Degree: Software Engineering</h3>
-                        <div class="school">ENSIAS, National School of Computer Science and Systems Analysis</div>
-                        <div class="meta">2018 — 2020 · Rabat, Morocco</div>
-                        <p>With high honors, top of the class.</p>
-                    </div>
-                </div>
-                <div class="card edu">
-                    <div class="icon-box"><i class="fa fa-graduation-cap"></i></div>
-                    <div>
-                        <h3>Bachelor's Degree in Mathematical Sciences and Applications</h3>
-                        <div class="school">Faculty of Sciences of Oujda (Mohammed I University)</div>
-                        <div class="meta">2016 — 2017 · Oujda, Morocco</div>
-                        <p>With high honors, top of the class.</p>
+                    <div class="langs">
+                        <div class="sub mono">Extracurricular</div>
+                        <p>Hult Prize, Head of Technical Unit.</p>
                     </div>
                 </div>
             </div>
-
-            <aside>
-                <h3 class="side-title reveal"><i class="fa fa-certificate"></i> Certifications</h3>
-                <div class="cert-list" data-stagger="0.08">
-                    <a class="card cert" href="https://www.credly.com/badges/db944956-17a4-4ac9-a585-ff1e9dc377e7/public_url" target="_blank" rel="noopener">
-                        <span class="cert-icon"><i class="fa fa-amazon"></i></span>
-                        <div><h4>AWS Certified Solutions Architect – Associate</h4><span>Amazon Web Services · Credly</span></div>
-                        <i class="fa fa-external-link"></i>
-                    </a>
-                    <a class="card cert" href="https://www.credly.com/badges/acd3b021-943e-46c1-b23a-2e109614621c/public_url" target="_blank" rel="noopener">
-                        <span class="cert-icon"><i class="fa fa-amazon"></i></span>
-                        <div><h4>AWS Certified Developer – Associate</h4><span>Amazon Web Services · Credly</span></div>
-                        <i class="fa fa-external-link"></i>
-                    </a>
-                    <a class="card cert" href="https://www.credly.com/badges/df574de3-71af-41e6-b8e6-f13d1d486213/public_url" target="_blank" rel="noopener">
-                        <span class="cert-icon"><i class="fa fa-amazon"></i></span>
-                        <div><h4>AWS Certified Cloud Practitioner</h4><span>Amazon Web Services · Credly</span></div>
-                        <i class="fa fa-external-link"></i>
-                    </a>
-                    <a class="card cert" href="https://www.credly.com/badges/50be2ff1-38bc-4c83-b792-7b17332b605a/public_url" target="_blank" rel="noopener">
-                        <span class="cert-icon scrum"><i class="fa fa-refresh"></i></span>
-                        <div><h4>Scrum Foundation Professional Certificate (SFPC)</h4><span>CertiProf · Credly</span></div>
-                        <i class="fa fa-external-link"></i>
-                    </a>
-                </div>
-
-                <div class="card lang-card no-lift reveal">
-                    <h3 class="side-title"><i class="fa fa-language"></i> Languages</h3>
-                    <div class="lang"><div class="lang-row">Arabic <span>Native</span></div><div class="bar"><i style="--w:100%"></i></div></div>
-                    <div class="lang"><div class="lang-row">French <span>Proficient</span></div><div class="bar"><i style="--w:90%"></i></div></div>
-                    <div class="lang"><div class="lang-row">English <span>Proficient</span></div><div class="bar"><i style="--w:90%"></i></div></div>
-                </div>
-            </aside>
         </div>
     </div>
 </section>
 
-<!-- ============ BEYOND WORK ============ -->
-<section id="beyond" class="section">
-    <div class="container">
-        <div class="section-head center reveal">
-            <span class="eyebrow">06 · Beyond work</span>
-            <h2>Design &amp; <span class="grad-text">interests</span></h2>
-            <p>Graphic design has long been a creative outlet for me. Here is a selection of logos and posters.</p>
-        </div>
+<!-- ============ ELSEWHERE ============ -->
+<section id="elsewhere" class="section">
+    <div class="wrap grid">
+        <div class="label mono"><b>06</b> — Elsewhere</div>
+        <div>
+            <h2 class="reveal">Away from the terminal, I <em>design</em>.</h2>
 
-        <div class="filters reveal" role="group" aria-label="Filter designs">
-            <button class="filter active" data-filter="all" aria-pressed="true">All</button>
-            <button class="filter" data-filter="logo" aria-pressed="false">Logos</button>
-            <button class="filter" data-filter="poster" aria-pressed="false">Posters</button>
-        </div>
+            <div class="filters mono reveal" role="group" aria-label="Filter designs">
+                <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+                <button class="filter" data-filter="logo" aria-pressed="false">Logos</button>
+                <button class="filter" data-filter="poster" aria-pressed="false">Posters</button>
+            </div>
 
-        <div class="gallery" data-stagger="0.06">
-            <a class="shot" data-cat="logo" href="https://www.behance.net/gallery/10626301/Logo-Collection" target="_blank" rel="noopener">
-                <img src="images/logo1.png" alt="Logo design" loading="lazy"><figcaption>Logo collection <i class="fa fa-external-link"></i></figcaption>
-            </a>
-            <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/19435505/School-magazine-" target="_blank" rel="noopener">
-                <img src="images/poster2.jpg" alt="School magazine poster" loading="lazy"><figcaption>School magazine <i class="fa fa-external-link"></i></figcaption>
-            </a>
-            <a class="shot" data-cat="logo" href="https://www.behance.net/gallery/10626301/Logo-Collection" target="_blank" rel="noopener">
-                <img src="images/logo2.png" alt="Logo design" loading="lazy"><figcaption>Logo collection <i class="fa fa-external-link"></i></figcaption>
-            </a>
-            <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/10602227/Celebration-With-Oncobe" target="_blank" rel="noopener">
-                <img src="images/poster1.jpg" alt="Celebration poster" loading="lazy"><figcaption>Celebration with Oncobe <i class="fa fa-external-link"></i></figcaption>
-            </a>
-            <a class="shot" data-cat="logo" href="https://www.behance.net/gallery/10626301/Logo-Collection" target="_blank" rel="noopener">
-                <img src="images/logo3.png" alt="Logo design" loading="lazy"><figcaption>Logo collection <i class="fa fa-external-link"></i></figcaption>
-            </a>
-            <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/20033159/_" target="_blank" rel="noopener">
-                <img src="images/poster3.jpg" alt="Poster design" loading="lazy"><figcaption>Poster <i class="fa fa-external-link"></i></figcaption>
-            </a>
-            <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/10644255/The-Small-Riyadh" target="_blank" rel="noopener">
-                <img src="images/autre1.jpg" alt="The Small Riyadh poster" loading="lazy"><figcaption>The Small Riyadh <i class="fa fa-external-link"></i></figcaption>
-            </a>
-        </div>
+            <div class="gallery reveal">
+                <a class="shot" data-cat="logo" href="https://www.behance.net/gallery/10626301/Logo-Collection" target="_blank" rel="noopener"><img src="images/logo1.png" alt="Logo design" loading="lazy"><span class="mono">Logo collection ↗</span></a>
+                <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/19435505/School-magazine-" target="_blank" rel="noopener"><img src="images/poster2.jpg" alt="School magazine cover" loading="lazy"><span class="mono">School magazine ↗</span></a>
+                <a class="shot" data-cat="logo" href="https://www.behance.net/gallery/10626301/Logo-Collection" target="_blank" rel="noopener"><img src="images/logo2.png" alt="Logo design" loading="lazy"><span class="mono">Logo collection ↗</span></a>
+                <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/10602227/Celebration-With-Oncobe" target="_blank" rel="noopener"><img src="images/poster1.jpg" alt="Celebration poster" loading="lazy"><span class="mono">Celebration ↗</span></a>
+                <a class="shot" data-cat="logo" href="https://www.behance.net/gallery/10626301/Logo-Collection" target="_blank" rel="noopener"><img src="images/logo3.png" alt="Logo design" loading="lazy"><span class="mono">Logo collection ↗</span></a>
+                <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/20033159/_" target="_blank" rel="noopener"><img src="images/poster3.jpg" alt="Poster design" loading="lazy"><span class="mono">Poster ↗</span></a>
+                <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/10644255/The-Small-Riyadh" target="_blank" rel="noopener"><img src="images/autre1.jpg" alt="The Small Riyadh artwork" loading="lazy"><span class="mono">The Small Riyadh ↗</span></a>
+            </div>
 
-        <div class="interests" data-stagger="0.08">
-            <div class="card interest"><div class="icon-box"><i class="fa fa-music"></i></div><h3>Music</h3><p>Classical is my favorite</p></div>
-            <div class="card interest"><div class="icon-box"><i class="fa fa-gamepad"></i></div><h3>Games</h3><p>Video games</p></div>
-            <div class="card interest"><div class="icon-box"><i class="fa fa-futbol-o"></i></div><h3>Football</h3><p>Watching matches</p></div>
-            <div class="card interest"><div class="icon-box"><i class="fa fa-film"></i></div><h3>Movies</h3><p>Films &amp; series</p></div>
+            <p class="interests reveal">
+                Otherwise you'll find me listening to music (classical, mostly), playing video games,
+                watching football, or catching up on films and series.
+            </p>
         </div>
     </div>
 </section>
 
 <!-- ============ CONTACT ============ -->
-<section id="contact" class="section">
-    <div class="container">
-        <div class="contact-panel reveal zoom">
-            <span class="eyebrow">07 · Contact</span>
-            <h2>Let's build something <span class="grad-text">reliable</span>.</h2>
-            <p>Feel free to reach out to collaborate on your projects or just to talk cloud, SRE and automation.</p>
+<section id="contact" class="section contact">
+    <div class="wrap grid">
+        <div class="label mono"><b>07</b> — Contact</div>
+        <div>
+            <h2 class="reveal">Let's <em>talk</em>.</h2>
+            <a class="email reveal" href="mailto:barkaniismail1@gmail.com"><span class="link">barkaniismail1@gmail.com</span></a>
 
-            <div class="contact-items" data-stagger="0.08">
-                <a class="card contact-item" href="mailto:barkaniismail1@gmail.com">
-                    <div class="icon-box"><i class="fa fa-envelope"></i></div>
-                    <div><small>Email</small><span>barkaniismail1@gmail.com</span></div>
-                </a>
-                <a class="card contact-item" href="tel:+33698617577">
-                    <div class="icon-box"><i class="fa fa-phone"></i></div>
-                    <div><small>Phone</small><span>+33 6 98 61 75 77</span></div>
-                </a>
-                <div class="card contact-item">
-                    <div class="icon-box"><i class="fa fa-map-marker"></i></div>
-                    <div><small>Location</small><span>Grenoble, France</span></div>
-                </div>
-            </div>
-
-            <div class="socials">
-                <a href="https://www.linkedin.com/in/ismail-barkani" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
-                <a href="https://github.com/IsmailBarkani" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github"></i></a>
-                <a href="https://medium.com/@barkaniismail1_56446" target="_blank" rel="noopener" aria-label="Medium"><i class="fa fa-medium"></i></a>
-                <a href="https://twitter.com/IsmailBarkani" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
-            </div>
+            <dl class="contact-meta reveal">
+                <div><dt class="mono">Phone</dt><dd><a class="link" href="tel:+33698617577">+33 6 98 61 75 77</a></dd></div>
+                <div><dt class="mono">Based in</dt><dd>Grenoble, France</dd></div>
+                <div><dt class="mono">Elsewhere</dt><dd>
+                    <a class="link" href="https://www.linkedin.com/in/ismail-barkani-63829b12b/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="link" href="https://github.com/IsmailBarkani" target="_blank" rel="noopener">GitHub</a>
+                    <a class="link" href="https://medium.com/@barkaniismail1_56446" target="_blank" rel="noopener">Medium</a>
+                    <a class="link" href="https://twitter.com/IsmailBarkani" target="_blank" rel="noopener">Twitter</a>
+                </dd></div>
+            </dl>
         </div>
     </div>
 </section>
@@ -612,13 +468,13 @@
 </main>
 
 <footer>
-    <div class="container">
+    <div class="wrap mono">
         <span>© <span id="year">2026</span> Ismail Barkani</span>
-        <span>Senior Site Reliability Engineer · <a href="#home">Back to top</a></span>
+        <a class="link" href="#top">Back to top ↑</a>
     </div>
 </footer>
 
-<button id="to-top" aria-label="Back to top"><i class="fa fa-arrow-up"></i></button>
+<div class="preview" aria-hidden="true"><img alt=""></div>
 
 <script src="javascript/portfolio.js"></script>
 </body>
