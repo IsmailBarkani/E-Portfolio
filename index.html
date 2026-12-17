@@ -2,1395 +2,624 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-    <meta name="author" content="Trimatrix Lab">
-    <meta name="description" content="">
-    <meta name="keywords" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Ismail Barkani">
+    <meta name="description" content="Ismail Barkani - Senior Site Reliability Engineer based in Grenoble, France. Multi-cloud infrastructure, Kubernetes, Terraform, DevOps and FinOps.">
+    <meta name="keywords" content="SRE, Site Reliability Engineer, DevOps, Cloud, AWS, GCP, Azure, Kubernetes, Terraform, Terragrunt, FinOps">
+    <meta name="theme-color" content="#070b14">
 
+    <!-- Social preview -->
+    <meta property="og:title" content="Ismail Barkani | Senior Site Reliability Engineer">
+    <meta property="og:description" content="Multi-cloud infrastructure, Kubernetes reliability, Infrastructure as Code and FinOps automation.">
+    <meta property="og:image" content="images/me_profile.jpg">
+    <meta property="og:type" content="website">
 
     <title>Ismail Barkani | Portfolio</title>
     <link rel="icon" href="images/log.png">
-
-    <!--APPLE TOUCH ICON-->
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 
-    <!-- GOOGLE FONT -->
-    <link href='https://fonts.googleapis.com/css?family=Raleway:500' rel='stylesheet' type='text/css'>
-    <link href='https://fonts.googleapis.com/css?family=Muli' rel='stylesheet' type='text/css'>
-
-
-    <!-- MATERIAL ICON FONT -->
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    <!-- FONT AWESOME -->
+    <!-- Icons -->
     <link href="stylesheets/font-awesome.min.css" rel="stylesheet">
 
-
-    <!-- ANIMATION -->
-    <link href="stylesheets/animate.min.css" rel="stylesheet">
-
-
-    <!-- MATERIALIZE -->
-    <link href="stylesheets/materialize.css" rel="stylesheet">
-    <!-- BOOTSTRAP -->
-    <link href="stylesheets/bootstrap.min.css" rel="stylesheet">
-
-
-    <!-- CUSTOM STYLE -->
-    <link href="stylesheets/style_dark_dark.css" id="switch_style" rel="stylesheet">
-
+    <!-- Styles -->
+    <link href="stylesheets/portfolio.css" rel="stylesheet">
 </head>
-<body>
+<body class="is-loading">
 
+<div class="ambient" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div id="progress" aria-hidden="true"></div>
 
-<!--==========================================
-                  PRE-LOADER
-===========================================-->
-<div id="loading">
-    <div id="loading-center">
-        <div id="loading-center-absolute">
-            <div class="box-holder animated bounceInDown">
-                <span class="load-box"><span class="box-inner"></span></span>
-            </div>
-            <!-- NAME & STATUS -->
-            <div class="text-holder text-center">
-                <h2>Ismail BARKANI</h2>
-                <h6>Software Engineer</h6>
-            </div>
-        </div>
+<!-- ============ PRELOADER ============ -->
+<div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+        <div class="loader-ring"></div>
+        <div class="loader-name">Ismail Barkani</div>
+        <div class="loader-role">$ booting portfolio...</div>
     </div>
 </div>
 
-<!--==========================================
-                    HEADER
-===========================================-->
-<header id="home">
-    <nav id="theMenu" class="menu">
-
-        <!--MENU-->
-        <div id="menu-options" class="menu-wrap">
-
-            <!--PERSONAL LOGO-->
-            <div class="logo-flat">
-                <img alt="personal-logo" class="img-responsive" src="images/log.png">
-            </div>
-            <br>
-
-            <!--OPTIONS-->
-            <a href="#home"><i class="title-icon fa fa-user"></i>Main</a>
-            <a href="#about"><i class="title-icon fa fa-dashboard"></i>About me</a>
-            <a href="#education"><i class="title-icon fa fa-graduation-cap"></i>Education</a>
-            <a href="#skills"><i class="title-icon fa fa-sliders"></i>Skills</a>
-            <a href="#experience"><i class="title-icon fa fa-suitcase"></i>Work Experience</a>
-            <a href="#portfolios"><i class="title-icon fa fa-archive"></i>Hobbies </a>
-            <a href="#contact"><i class="title-icon fa fa-envelope"></i>Contact me</a>
-        </div>
-
-        <!-- MENU BUTTON -->
-        <div id="menuToggle">
-            <div class="toggle-normal">
-                <i class="material-icons top-bar">remove</i>
-                <i class="material-icons middle-bar">remove</i>
-                <i class="material-icons bottom-bar">remove</i>
-            </div>
-        </div>
-    </nav>
-
-    <div class="header-background section">
-        <div id="v-card-holder">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12 col-sm-12 col-xs-12">
-
-                        <!-- V-CARD -->
-                        <div id="v-card" class="card">
-
-                            <!-- PROFILE PICTURE -->
-                            <div id="profile" class="right">
-                                <img alt="profile-image" class="img-responsive" src="images/profile.png">
-                                <div class="slant"></div>
-                                <div class="btn-floating btn-large add-btn">
-                                    <i class="material-icons">contact_mail</i></div>
-                            </div>
-
-                            <div class="card-content">
-
-                                <!-- NAME & STATUS -->
-                                <div class="info-headings">
-                                    <h4 class="text-uppercase left">Ismail Barkani</h4>
-                                    <h6 class="text-capitalize left">Software Engineer</h6>
-                                </div>
-
-                                <!-- CONTACT INFO -->
-                                <div class="infos">
-                                    <ul class="profile-list">
-                                        <li class="clearfix">
-                                            <span class="title"><i class="material-icons">email</i></span>
-                                            <span class="content">barkaniismail1@gmail.com</span>
-                                        </li>
-                                        <li class="clearfix">
-                                            <span class="title"><i class="material-icons">language</i></span>
-                                            <span class="content">https://github.com/IsmailBarkani</span>
-                                        </li>
-                                        <li class="clearfix">
-                                            <span class="title"><i class="material-icons">phone</i></span>
-                                            <span class="content">+33 6 98 61 75 77</span>
-                                        </li>
-                                        <li class="clearfix">
-                                            <span class="title"><i class="material-icons">place</i></span>
-                                            <span class="content">38000 Grenoble, France</span>
-                                        </li>
-
-                                    </ul>
-                                </div>
-
-                                <!--LINKS-->
-                                <div class="links">
-                                    <!-- TWITTER-->
-                                    <a href="https://twitter.com/IsmailBarkani" target="_blanc" class="social  btn-floating blue"><i
-                                            class="fa fa-twitter"></i></a>
-                                    <!-- LINKEDIN-->
-                                    <a href="https://www.linkedin.com/in/ismail-barkani-63829b12b/" target="_blanc" class="social  btn-floating blue darken-3"><i
-                                            class="fa fa-linkedin"></i></a>
-                                    <!-- RSS-->
-                                    <a href="https://github.com/IsmailBarkani" target="_blanc" class="social  btn-floating black darken-3"><i
-                                            class="fa fa-github"></i></a>
-                                    <!-- LINKEDIN-->
-                                    <a href="https://medium.com/@barkaniismail1_56446" target="_blanc" class="social  btn-floating black darken-3"><i
-                                        class="fa fa-medium"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+<!-- ============ NAVIGATION ============ -->
+<header class="nav">
+    <div class="container">
+        <a href="#home" class="brand" aria-label="Back to top">
+            <span class="brand-mark">IB</span>
+            <span>Ismail Barkani</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fa fa-bars"></i></button>
+        <nav class="nav-links" aria-label="Main">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#beyond">Beyond work</a>
+            <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
     </div>
 </header>
 
-<!--==========================================
-                   ABOUT
-===========================================-->
-<div id="about" class="section">
+<main>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+    <canvas id="network" aria-hidden="true"></canvas>
     <div class="container">
-        <div class="row">
-            <div class="col-md-12">
-                
-                <!-- DETAILS -->
-                <div id="about-card" class="card">
-                    <div class="card-content">
-                        <!-- ABOUT PARAGRAPH -->
-                        <p>
-                            DevOps and Software Engineer, I have always been passionate about computer science and mathematics. After obtaining my high school diploma, I joined the Faculty of Sciences in Oujda, where I earned a bachelor's degree in mathematical and computer sciences with high honors. I then pursued further studies at the National School of Computer Science and Systems Analysis (ENSIAS, Morocco), specializing in software engineering. My journey also led me to ENSIMAG (France), where I completed an engineering program in Information Systems Engineering (ISI) as part of a dual-degree program. <br> <br>
-
-                            Currently, I am a versatile software engineer, passionate about cloud computing, DevOps, and process automation. I combine my skills in programming, problem-solving, and designing complex architectures to develop innovative and efficient solutions.
-
-<br><br>In my current role in:
-
-<br>• DevOps: I design, implement, and maintain CI/CD pipelines to ensure smooth and efficient software delivery. I also automate cloud infrastructure provisioning using Infrastructure as Code (IaC) tools and custom scripts.
-<br>• Cloud: I develop and maintain cloud-native solutions, including migrating legacy systems to serverless architectures on AWS. My AWS certifications validate my expertise in this domain.
-<br>• Support: I provide Level 3 (L3) technical support, conducting in-depth root cause analyses (RCA) and resolving complex issues using monitoring and diagnostic tools.
-<br>• Backend Development: I design and implement REST APIs that adhere to industry standards and best practices, ensuring robust, scalable, and maintainable solutions.
-<br><br>With strong creativity, excellent organization, and a high level of autonomy, I am always motivated to learn, share my knowledge, and tackle new challenges. My meticulous organization is a key asset in achieving goals while adapting my actions to constraints.
-
-<br>I am open to opportunities where I can continue to innovate, collaborate, and actively contribute to ambitious projects.
-                        </p>
-                    </div>
-                    <div class="section-title">
-                        <h2 class="text-uppercase text-center"><i class="title-icon fa fa-book"></i>Portfolio</h2>
-                    </div>
-                    <!-- BUTTONS -->
-                    <div id="about-btn" class="card-action">
-                        <div class="about-btn">
-                            <!-- DOWNLOAD CV BUTTON -->
-                            <a href="https://ismailbarkani.github.io/E-Portfolio/barkani_cv.pdf" target="_blanc" class="btn waves-effect">Mon CV</a>
-                            <a href="https://ismailbarkani.github.io/E-Portfolio/barkani_cv_en.pdf" target="_blanc" class="btn waves-effect">My resume</a>
-                            <!-- CONTACT BUTTON -->
-                           <!--  <a href="https://ismailbarkani.github.io/E-Portfolio/bp.pdf" target="_blanc" class="btn waves-effect"> <span style="font-size: 12px;">Bilan Personnel (2019)</spans></a>-->
-                          <!--   <a href="https://ismailbarkani.github.io/E-Portfolio/lm.pdf" target="_blanc" class="btn waves-effect">Bilan personnel</a> <br>
-                            <a href="https://ismailbarkani.github.io/E-Portfolio/pm.pdf"target="_blanc"  class="btn waves-effect" style="font-size: 11px;">Prospection du marché</a>
-                            <a href="https://ismailbarkani.github.io/E-Portfolio/pp.pdf"target="_blanc"  class="btn waves-effect" style="font-size: 12px;">Projet professionel</a>CONTACT BUTTON -->
-
-                        </div>
-                    </div>
-                    <br><br>
-                    <div class="section-title">
-                        <h2 class="text-uppercase text-center"><i class="title-icon fa fa-certificate"></i>Certification</h2>
-                    </div>
-                    <!-- BUTTONS -->
-                    <div id="about-btn" class="card-action">
-                        <div class="about-btn">
-                            <!-- DOWNLOAD CV BUTTON -->
-                            <a href="https://www.credly.com/badges/acd3b021-943e-46c1-b23a-2e109614621c/public_url" target="_blanc" class="btn waves-effect" style="font-size:10px; ">AWS Developer Associate</a>
-                            <a href="https://www.credly.com/badges/db944956-17a4-4ac9-a585-ff1e9dc377e7/public_url" target="_blanc" class="btn waves-effect" style="font-size:10px; ">AWS Solutions Architect</a>
-                            <a href="https://www.credly.com/badges/df574de3-71af-41e6-b8e6-f13d1d486213/public_url" target="_blanc" class="btn waves-effect" style="font-size:10px; ">AWS Cloud Practitioner</a>
-                            <a href="https://www.credly.com/badges/50be2ff1-38bc-4c83-b792-7b17332b605a/public_url" target="_blanc" class="btn waves-effect" style="font-size:10px; ">Scrum - SFPC</a>
-                            <!-- CONTACT BUTTON -->
-                           <!--  <a href="https://ismailbarkani.github.io/E-Portfolio/bp.pdf" target="_blanc" class="btn waves-effect"> <span style="font-size: 12px;">Bilan Personnel (2019)</spans></a>-->
-                          <!--   <a href="https://ismailbarkani.github.io/E-Portfolio/lm.pdf" target="_blanc" class="btn waves-effect">Bilan personnel</a> <br>
-                            <a href="https://ismailbarkani.github.io/E-Portfolio/pm.pdf"target="_blanc"  class="btn waves-effect" style="font-size: 11px;">Prospection du marché</a>
-                            <a href="https://ismailbarkani.github.io/E-Portfolio/pp.pdf"target="_blanc"  class="btn waves-effect" style="font-size: 12px;">Projet professionel</a>CONTACT BUTTON -->
-
-                        </div>
-                    </div>
-                </div>
+        <div class="hero-copy">
+            <div class="status-pill reveal"><span class="pulse"></span> Currently <strong>Senior SRE at Criteo</strong></div>
+            <p class="hero-hello reveal" style="--d:.08s">Hi, I'm</p>
+            <h1 class="reveal" style="--d:.16s">Ismail <span class="grad-text">Barkani</span></h1>
+            <div class="hero-role reveal" style="--d:.24s" aria-label="Senior Site Reliability Engineer">
+                <span class="prompt">&gt;</span><span id="typed"></span><span class="caret"></span>
             </div>
+            <p class="hero-lead reveal" style="--d:.32s">
+                I build and operate reliable, cost-efficient cloud platforms across AWS, GCP, Azure and Nebius,
+                from Infrastructure as Code and production Kubernetes to GPU infrastructure for AI workloads.
+            </p>
+            <div class="hero-actions reveal" style="--d:.4s">
+                <a href="i_barkani_resume.pdf" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa fa-download"></i> Download resume</a>
+                <a href="#contact" class="btn btn-ghost"><i class="fa fa-envelope"></i> Get in touch</a>
+            </div>
+            <div class="hero-meta reveal" style="--d:.48s">
+                <span><i class="fa fa-map-marker"></i> Grenoble, France</span>
+                <span><i class="fa fa-envelope"></i> barkaniismail1@gmail.com</span>
+                <span><i class="fa fa-phone"></i> +33 6 98 61 75 77</span>
+            </div>
+            <div class="socials reveal" style="--d:.56s">
+                <a href="https://www.linkedin.com/in/ismail-barkani" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                <a href="https://github.com/IsmailBarkani" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github"></i></a>
+                <a href="https://medium.com/@barkaniismail1_56446" target="_blank" rel="noopener" aria-label="Medium"><i class="fa fa-medium"></i></a>
+                <a href="https://twitter.com/IsmailBarkani" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <div class="portrait reveal zoom" style="--d:.3s">
+            <div class="portrait-ring blur" aria-hidden="true"></div>
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-img">
+                <img src="images/me_profile.jpg" alt="Ismail Barkani speaking at a cloud native conference">
+            </div>
+            <div class="float-badge b1"><i class="fa fa-cloud"></i><div>Multi-cloud<small>AWS · GCP · Azure · Nebius</small></div></div>
+            <div class="float-badge b2"><i class="fa fa-certificate"></i><div>AWS Certified<small>3 certifications</small></div></div>
+        </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down"></a>
+</section>
+
+<!-- ============ STATS ============ -->
+<div class="stats">
+    <div class="container">
+        <div class="stats-grid reveal">
+            <div class="stat"><div class="stat-value grad-text" data-count="4" data-suffix="+">0</div><div class="stat-label">Years in DevOps &amp; SRE</div></div>
+            <div class="stat"><div class="stat-value grad-text" data-count="4">0</div><div class="stat-label">Cloud providers in production</div></div>
+            <div class="stat"><div class="stat-value grad-text" data-count="4">0</div><div class="stat-label">Professional certifications</div></div>
         </div>
     </div>
 </div>
 
-<!--==========================================
-                   EDUCATION
-===========================================-->
-<section id="education" class="section">
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
     <div class="container">
-        <!-- SECTION TITLE -->
-        <div class="section-title">
-            <h4 class="text-uppercase text-center"><i class="title-icon fa fa-graduation-cap"></i>Education</h4>
+        <div class="section-head reveal">
+            <span class="eyebrow">01 · About me</span>
+            <h2>Reliable infrastructure, <span class="grad-text">automated end to end.</span></h2>
         </div>
 
-            <div id="timeline-education">
-                
-                <!-- SECOND TIMELINE 
-            <div class="timeline-block">
-                <!-s- DOT -s->
-                <div class="timeline-dot"><i class="fa fa-graduation-cap"></i></div>
-                <!s-- TIMELINE CONTENT -s->
-                <div class="card timeline-content">
-                    <div class="card-content">
-                        <!s-- TIMELINE TITLE -s->
-                        <h6 class="timeline-title">Diplôme Master - Advanced Information Systems and Software Engineering</h6>
-                        <!-s- TIMELINE TITLE INFO -s->
-                        <div class="timeline-info">
-                            <h6>
-                                <small>Grenoble INP - ENSIMAG</small>
-                            </h6>
-                            <h6>
-                                <small>2021 - Février 2022</small>
-                            </h6>
-                        </div>
-                        <!-s- TIMELINE PARAGRAPH -s->
-                        <p>
-                            Programme de double Diplôme avec ENSIAS
-                        </p>
-                    </div>
-                </div>
-            </div>-->
-            <!-- SECOND TIMELINE -->
-            <div class="timeline-block">
-                <!-- DOT -->
-                <div class="timeline-dot"><i class="fa fa-graduation-cap"></i></div>
-                <!-- TIMELINE CONTENT -->
-                <div class="card timeline-content">
-                    <div class="card-content">
-                        <!-- TIMELINE TITLE -->
-                        <h6 class="timeline-title">Engineering degree : Information Systems Engineering</h6>
-                        <!-- TIMELINE TITLE INFO -->
-                        <div class="timeline-info">
-                            <h6>
-                                <small>Grenoble INP - ENSIMAG</small>
-                            </h6>
-                            <h6>
-                                <small>2020 - 2022</small>
-                            </h6>
-                        </div>
-                        <!-- TIMELINE PARAGRAPH -->
-                        <p>
-                            Programme de double Diplôme avec ENSIAS
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <!-- SECOND TIMELINE -->
-            <div class="timeline-block">
-                <!-- DOT -->
-                <div class="timeline-dot"><i class="fa fa-graduation-cap"></i></div>
-                <!-- TIMELINE CONTENT -->
-                <div class="card timeline-content">
-                    <div class="card-content">
-                        <!-- TIMELINE TITLE -->
-                        <h6 class="timeline-title">Engineering degree : Software engineering</h6>
-                        <!-- TIMELINE TITLE INFO -->
-                        <div class="timeline-info">
-                            <h6>
-                                <small>ENSIAS Rabat</small>
-                            </h6>
-                            <h6>
-                                <small>2018 - 2021</small>
-                            </h6>
-                        </div>
-                        <!-- TIMELINE PARAGRAPH -->
-                        <p>
-                            Engineering degree : Software engineering, with high honors, top of the class.
-                        </p>
-                    </div>
+        <div class="about-grid">
+            <div class="about-text reveal from-left">
+                <p>
+                    I'm a <strong>Senior Site Reliability Engineer at Criteo</strong> in Grenoble. I combine infrastructure engineering,
+                    automation and software development to deliver scalable, production-grade systems that stay reliable and cost-efficient.
+                </p>
+                <p>
+                    Before Criteo, I spent more than three years as a <strong>DevOps Engineer at Eviden</strong>, designing serverless
+                    microservices on AWS, implementing GitOps workflows, and building a CloudWatch-based alerting system that
+                    <strong>reduced incident response times by 60%</strong>.
+                </p>
+                <p>
+                    I've always been passionate about computer science and mathematics. After a bachelor's degree in mathematical sciences
+                    with high honors, I studied software engineering at <strong>ENSIAS</strong> (Morocco), then joined
+                    <strong>Grenoble INP - ENSIMAG</strong> through a dual-degree program, earning an engineering degree and a Master 2 (MoSIG).
+                </p>
+                <p>
+                    I'm always motivated to learn, share my knowledge and take on new challenges, and I'm open to opportunities
+                    to innovate, collaborate and contribute to ambitious projects.
+                </p>
+                <div class="about-extra">
+                    <span class="chip"><i class="fa fa-language"></i> Arabic · French · English</span>
+                    <span class="chip"><i class="fa fa-trophy"></i> Hult Prize, Head of Technical Unit</span>
                 </div>
             </div>
 
-            <!-- FOURTH TIMELINE -->
-            <div class="timeline-block">
-                <!-- DOT -->
-                <div class="timeline-dot"><i class="fa fa-graduation-cap"></i></div>
-                <!-- TIMELINE CONTENT -->
-                <div class="card timeline-content">
-                    <div class="card-content">
-                        <!-- TIMELINE TITLE -->
-                        <h6 class="timeline-title">Bachelor's degree in Mathematical Sciences and Applications.</h6>
-                        <!-- TIMELINE TITLE INFO -->
-                        <div class="timeline-info">
-                            <h6>
-                                <small>Faculty of Sciences of Oujda (UMP - Mohammed I University).</small>
-                            </h6>
-                            <h6>
-                                <small>2016 - 2017</small>
-                            </h6>
-                        </div>
-                        <!-- TIMELINE PARAGRAPH -->
-                        <p>
-                            Bachelor's degree in Mathematical Sciences and Applications, with high honors, top of the class.
-
-                        </p>
-                        <!-- BUTTON TRIGGER MODAL -->
-                        <a href="#" class="modal-dot" data-toggle="modal" data-target="#myModal-9">
-                            <i class="fa fa-ellipsis-h" aria-hidden="true"></i>
-                        </a>
-
-                    </div>
+            <div class="focus-grid" data-stagger="0.08">
+                <div class="card focus">
+                    <div class="icon-box"><i class="fa fa-cloud"></i></div>
+                    <h3>Multi-cloud infrastructure</h3>
+                    <p>AWS, GCP, Azure and Nebius, including cloud networking and interconnects.</p>
+                </div>
+                <div class="card focus">
+                    <div class="icon-box"><i class="fa fa-code"></i></div>
+                    <h3>Infrastructure as Code</h3>
+                    <p>Reusable Terraform and Terragrunt modules and automated provisioning workflows.</p>
+                </div>
+                <div class="card focus">
+                    <div class="icon-box"><i class="fa fa-heartbeat"></i></div>
+                    <h3>Reliability</h3>
+                    <p>Production Kubernetes reliability, SLOs, SLIs and incident management.</p>
+                </div>
+                <div class="card focus">
+                    <div class="icon-box"><i class="fa fa-bolt"></i></div>
+                    <h3>AI &amp; GPU infrastructure</h3>
+                    <p>GPU infrastructure supporting internal AI and LLM workloads.</p>
+                </div>
+                <div class="card focus wide">
+                    <div class="icon-box"><i class="fa fa-line-chart"></i></div>
+                    <h3>Cloud FinOps</h3>
+                    <p>Automation and internal cost-management tooling, including budget monitoring for multi-cloud projects.</p>
                 </div>
             </div>
-            <!-- FIFTH TIMELINE 
-            <div class="timeline-block">
-                <!-s- DOT s-s->
-                <div class="timeline-dot"><i class="fa fa-graduation-cap"></i></div>
-                <!-s-ss TIMELINE CONTENT -s->
-                <div class="card timeline-content">
-                    <div class="card-content">
-                        <!-s- TIMELINE TITLE -s->
-                        <h6 class="timeline-title">DEUG en science mathématiques et application</h6>
-                        <!-s- TIMELINE TITLE INFO -s->
-                        <div class="timeline-info">
-                            <h6>
-                                <small>Faculté des sciences d'Oujda (UMP)</small>
-                            </h6>
-                            <h6>
-                                <small>2014 - 2016</small>
-                            </h6>
-                        </div>
-                        <!-s- TIMELINE PARAGRAPH -s->
-                        <p>
-                            Diplôme d'Etude Universitaire Génerale (DEUG), Sciences mathématique et applications, Mention très bien, majorant de promotion.
-                        </p>
-                        <!s-- BUTTON TRIGGER MODAL -s->
-                        <a href="#" class="modal-dot" data-toggle="modal" data-target="#myModal-2">
-                            <i class="fa fa-ellipsis-h" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <!-s- SIXTH TIMELINE -s->
-            <div class="timeline-block">
-                <!-s- DOT --s>
-                <div class="timeline-dot"><i class="fa fa-graduation-cap"></i></div>
-                <!-- TIMELINE CONTENT --s>
-                <div class="card timeline-content">
-                    <div class="card-content">
-                        <!-s- TIMELINE TITLE --s>
-                        <h6 class="timeline-title">Baccalauréat En Sciences Mathématiques</h6>
-                        <!-s- TIMELINE TITLE INFO -s->
-                        <div class="timeline-info">
-                            <h6>
-                                <small>Lycée Ibn Al-Haytam, AL Arouit, Nador </small>
-                            </h6>
-                            <h6>
-                                <small>2013 - 2014</small>
-                            </h6>
-                        </div>
-                        <!-s- TIMELINE PARAGRAPH -s->
-                        <p>
-                        Pourvoir poursuivre les études dans la plupart des domaines scientifiques ou technologiques et y participer avec efficacité et créativité.
-                        
-                        </p>
-                        <!-s- BUTTON TRIGGER MODAL -s->
-                        <a href="#" class="modal-dot" data-toggle="modal" data-target="#myModal-3">
-                            <i class="fa fa-ellipsis-h" aria-hidden="true"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>-->
-
         </div>
     </div>
 </section>
 
-
-<!--==========================================
-                   EXPERIENCE
-===========================================-->
+<!-- ============ EXPERIENCE ============ -->
 <section id="experience" class="section">
     <div class="container">
-        <!-- SECTION TITLE -->
-        <div class="section-title">
-            <h4 class="text-uppercase text-center"><i class="title-icon fa fa-suitcase"></i>Work Experience</h4>
+        <div class="section-head reveal">
+            <span class="eyebrow">02 · Experience</span>
+            <h2>Where I've <span class="grad-text">worked</span></h2>
         </div>
 
-        <div id="timeline-experience">
-
-            <!-- FIRST TIMELINE -->
-            <div class="timeline-block" style="margin-top: 50px;">
-                <!-- DOT -->
-                <div class="timeline-dot"><i class="title-icon fa fa-suitcase"></i></div>
-                <!-- TIMELINE CONTENT -->
-                <div class="card timeline-content">
-                    <div class="card-content">
-                        <!-- TIMELINE TITLE -->
-                        <h6 class="timeline-title">Software Engineer</h6>
-                        <!-- TIMELINE TITLE INFO -->
-                        <div class="timeline-info">
-                            <h6>
-                                <small>Eviden</small>, <small>March 2022 - Present</small> <br> <small>Grenoble, France</small>
-                            </h6>
-                            <h6>
-                               
-                                <small>• Develop and maintain the backend of a serverless based application.
-                                        <br>• Automate cloud application and infrastructure deployment using IaC technologies.
-                                        <br>• Maintain and automate CI/CD processes.
-                                        <br>• Advanced troubleshooting by providing Level 3 support.
-                                        <br>• Oversee non-regression testing for a large B2B e-commerce platform.</small>
-                            </h6>
-                        </div>
-                        
-                        
+        <div class="timeline">
+            <article class="tl-item current reveal from-right">
+                <span class="tl-dot"></span>
+                <div class="card tl-card no-lift">
+                    <div class="tl-head">
+                        <h3>Senior Site Reliability Engineer <span class="at">@</span> <span class="company">Criteo</span></h3>
+                        <span class="tl-date">Sep 2025 — Present</span>
                     </div>
+                    <div class="tl-sub"><span><i class="fa fa-map-marker"></i> Grenoble, France</span><span class="badge-now"><span class="pulse"></span> Current role</span></div>
+                    <ul class="tl-list">
+                        <li><strong>Multi-cloud infrastructure engineering</strong> across AWS, GCP, Azure and Nebius.</li>
+                        <li>Develop and maintain reusable <strong>Infrastructure as Code</strong> modules and automated provisioning workflows using Terraform and Terragrunt.</li>
+                        <li>Cloud networking and interconnects.</li>
+                        <li>Production <strong>Kubernetes</strong> cluster reliability and infrastructure support.</li>
+                        <li>Support <strong>GPU infrastructure</strong> for internal AI and LLM workloads.</li>
+                        <li>Build <strong>FinOps automation</strong> and internal cost-management tooling, including budget monitoring for multi-cloud projects.</li>
+                    </ul>
+                    <div class="tags"><span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">Azure</span><span class="tag">Nebius</span><span class="tag">Terraform</span><span class="tag">Terragrunt</span><span class="tag">Kubernetes</span><span class="tag">FinOps</span></div>
                 </div>
-            </div>
+            </article>
 
-            <!-- FIRST TIMELINE -->
-            <div class="timeline-block" style="margin-top: 50px;">
-                <!-- DOT -->
-                <div class="timeline-dot"><i class="title-icon fa fa-suitcase"></i></div>
-                <!-- TIMELINE CONTENT -->
-                <div class="card timeline-content">
-                    <div class="card-content">
-                        <!-- TIMELINE TITLE -->
-                        <h6 class="timeline-title">Graduation Project - Software Engineer</h6>
-                        <!-- TIMELINE TITLE INFO -->
-                        <div class="timeline-info">
-                            <h6>
-                                <small>Eviden</small>, <small>March 2021 - Septembre 2021</small> <br>
-                            </h6>
-                            <h6>
-                               
-                                <small>Transforming a Monolithic Application into Serverless Microservices architecture.</small>
-                            </h6>
-                        </div>
-                        
-                        
+            <article class="tl-item reveal from-right">
+                <span class="tl-dot"></span>
+                <div class="card tl-card no-lift">
+                    <div class="tl-head">
+                        <h3>DevOps Engineer <span class="at">@</span> <span class="company">Eviden</span></h3>
+                        <span class="tl-date">Mar 2022 — Sep 2025</span>
                     </div>
+                    <div class="tl-sub"><span><i class="fa fa-map-marker"></i> Grenoble, France</span></div>
+                    <ul class="tl-list">
+                        <li>Designed and developed a scalable <strong>microservices architecture</strong> using a serverless structure.</li>
+                        <li>Automated infrastructure provisioning and configuration management with IaC technologies.</li>
+                        <li>Implemented a <strong>GitOps workflow</strong> using GitHub Actions, CloudFormation and Ansible.</li>
+                        <li>Developed a CloudWatch-based alerting system, <strong>reducing incident response times by 60%</strong>.</li>
+                        <li>Automated non-regression testing and reporting, <strong>cutting bug detection time by 30%</strong>.</li>
+                        <li>Automated regular operational tasks with custom Python and Bash scripts.</li>
+                        <li>Level 3 support.</li>
+                    </ul>
+                    <div class="tags"><span class="tag">AWS</span><span class="tag">Serverless</span><span class="tag">CloudFormation</span><span class="tag">GitHub Actions</span><span class="tag">Ansible</span><span class="tag">CloudWatch</span><span class="tag">Python</span><span class="tag">Bash</span></div>
                 </div>
-            </div>
+            </article>
 
-            <!-- FIRST TIMELINE -->
-            <div class="timeline-block" style="margin-top: 50px;">
-                <!-- DOT -->
-                <div class="timeline-dot"><i class="title-icon fa fa-suitcase"></i></div>
-                <!-- TIMELINE CONTENT -->
-                <div class="card timeline-content">
-                    <div class="card-content">
-                        <!-- TIMELINE TITLE -->
-                        <h6 class="timeline-title">Internship - Cloud and DevOps Engineer</h6>
-                        <!-- TIMELINE TITLE INFO -->
-                        <div class="timeline-info">
-                            <h6>
-                                <small>Rabat It Center</small>, <small>Jun 2020 - August 2020</small> <br>
-                            </h6>
-                            <h6>
-                                <small>Implementation of a DevOps Approach for Automating Web Project Development.</small>
-                            </h6>
-                        </div>
-                        
-                        
+            <article class="tl-item reveal from-right">
+                <span class="tl-dot"></span>
+                <div class="card tl-card no-lift">
+                    <div class="tl-head">
+                        <h3>Graduation Project, Cloud &amp; DevOps Engineer <span class="at">@</span> <span class="company">Eviden</span></h3>
+                        <span class="tl-date">Mar 2021 — Sep 2021</span>
                     </div>
+                    <div class="tl-sub"><span><i class="fa fa-map-marker"></i> Grenoble, France</span></div>
+                    <p class="tl-summary">Transforming a monolithic application into a serverless microservices architecture.</p>
+                    <ul class="tl-list">
+                        <li>Analyzed the monolithic architecture and identified coupling between services.</li>
+                        <li>Enhanced the communication protocol between services for a seamless migration.</li>
+                        <li>Reduced infrastructure dependencies by implementing a serverless approach.</li>
+                        <li>Implemented CI/CD pipelines to deploy all the microservices.</li>
+                    </ul>
+                    <div class="tags"><span class="tag">Git</span><span class="tag">Java</span><span class="tag">Python</span><span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">CloudFormation</span><span class="tag">DynamoDB</span><span class="tag">AWS Serverless</span></div>
                 </div>
-            </div>
+            </article>
 
-            <!-- FIRST TIMELINE -->
-            <div class="timeline-block" style="margin-top: 50px;">
-                <!-- DOT -->
-                <div class="timeline-dot"><i class="title-icon fa fa-suitcase"></i></div>
-                <!-- TIMELINE CONTENT -->
-                <div class="card timeline-content">
-                    <div class="card-content">
-                        <!-- TIMELINE TITLE -->
-                        <h6 class="timeline-title">Intenship - FullStack Developper</h6>
-                        <!-- TIMELINE TITLE INFO -->
-                        <div class="timeline-info">
-                            <h6>
-                                <small>YoSoBox</small>, <small>Jun 2019 - September 2019</small> <br>
-                            </h6>
-                            <h6>
-                                <small>Design and Development of an E-commerce Web Application(LogimaStore).</small>
-                            </h6>
-                        </div>
-                        
-                        
-                    </div>
-                </div>
-            </div>
+
         </div>
     </div>
 </section>
 
-<!--==========================================
-                   SKILLS
-===========================================-->
+<!-- ============ SKILLS ============ -->
 <section id="skills" class="section">
     <div class="container">
-        <!-- SECTION TITLE -->
-        <div class="section-title">
-            <h4 class="text-uppercase text-center"><i class="title-icon fa fa-sliders"></i>Skills</h4>
+        <div class="section-head center reveal">
+            <span class="eyebrow">03 · Skills</span>
+            <h2>My <span class="grad-text">toolbox</span></h2>
+            <p>The technologies and practices I use day to day to build, run and optimize cloud platforms.</p>
         </div>
-        <div class="row">
-            <div class="col-md-12 col-sm-12 col-xs-12">
-                <div id="skills-card" class="card">
-                    <div class="card-content">
-                        <div class="row">
-                            <div class="col-md-4 col-sm-4 col-xs-12">
-                                <!-- FIRST SKILL SECTION -->
-                                <div class="skills-title">
-                                    <h6 class="text-center">Programming language</h6>
-                                </div>
-                                <!-- FIRST SKILL BAR -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Java</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Python</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">80%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>C</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <br><br>
-                                <div class="skills-title">
-                                    <h6 class="text-center">Configuration Management</h6>
-                                </div>
-                                <!-- FIRST SKILL BAR -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Ansible</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <br><br> <br>
-                                 <!-- SECOND SKILL SECTION -->
-                                 <div class="skills-title">
-                                    <h6 class="text-center">Scripting</h6>
-                                </div>
-                                <!-- FIRST SKILL BAR -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Python</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Bash</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>PowerShell</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <br><br>
-                                <!-- SECOND SKILL SECTION -->
-                                <div class="skills-title">
-                                    <h6 class="text-center">DataBase</h6>
-                                </div>
-                                <!-- FIRST SKILL BAR -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>MySQL</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90">
-                                    <div class="skillbar-title"><span>PostgreSQL</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                            </div>
-                            <div class="col-md-4 col-sm-4 col-xs-12">
-                            
-                                 <!-- THIRD SKILL SECTION -->
-                                 <div class="skills-title">
-                                    <h6 class="text-center">CI/CD Pepline</h6>
-                                </div>
-                                <!-- FIRST SKILL BAR -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Jenkins</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Github Actions</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>AWS CodePipeline</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <br><br>
-                                <!-- THIRD SKILL SECTION -->
-                                <div class="skills-title">
-                                    <h6 class="text-center">Backend Development</h6>
-                                </div>
-                                <!-- FIRST SKILL BAR -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Java (Framworks: Spring, JEE)</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <br><br><br>
-                                <!-- THIRD SKILL SECTION -->
-                                <div class="skills-title">
-                                    <h6 class="text-center">Administration système</h6>
-                                </div>
-                                <!-- FIRST SKILL BAR -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Linux</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Scripting shell</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                            </div>
 
-                            <div class="col-md-4 col-sm-4 col-xs-12">
-                                <!-- SECOND SKILL SECTION -->
-                                <div class="skills-title">
-                                    <h6 class="text-center">IaC - infrastructure as Code</h6>
-                                </div>
-                                <!-- FIRST SKILL BAR -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Terraform</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Cloudformation</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <br><br>
-                                <div class="skills-title">
-                                    <br><br>
-                                    <h6 class="text-center">Containerization </h6>
-                                </div>
-                                <!-- FIRST SKILL BAR -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Kubernetes</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span> Docker</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <br>
-                                <!-- THIRD SKILL SECTION -->
-                                <div class="skills-title">
-                                    <h6 class="text-center">Monitoring</h6>
-                                </div>
-                                <!-- FIRST SKILL BAR -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>Elasticsearch</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                                <!-- SECOND SKILL BAR  -->
-                                <div class="skillbar" data-percent="90%">
-                                    <div class="skillbar-title"><span>AWS Athena</span></div>
-                                    <div class="skillbar-bar"></div>
-                                    <div class="skill-bar-percent">90%</div>
-                                </div>
-                            </div>
-                        </div>
-                        </div>
-                    </div>
-                </div>
+        <div class="skills-grid" data-stagger="0.06">
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-cloud"></i></div><h3>Cloud Platforms</h3></div>
+                <div class="tags"><span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">Azure</span><span class="tag">Nebius</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-code"></i></div><h3>Infrastructure as Code</h3></div>
+                <div class="tags"><span class="tag">Terraform</span><span class="tag">Terragrunt</span><span class="tag">CloudFormation</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-cubes"></i></div><h3>Containers &amp; Orchestration</h3></div>
+                <div class="tags"><span class="tag">Kubernetes</span><span class="tag">Docker</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-heartbeat"></i></div><h3>SRE &amp; Observability</h3></div>
+                <div class="tags"><span class="tag">SLOs</span><span class="tag">SLIs</span><span class="tag">Incident Management</span><span class="tag">CloudWatch</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-code-fork"></i></div><h3>CI/CD &amp; Automation</h3></div>
+                <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">Git</span><span class="tag">GitOps</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-bolt"></i></div><h3>AI &amp; GPU Infrastructure</h3></div>
+                <div class="tags"><span class="tag">Strands Agents</span><span class="tag">GPU Provisioning</span><span class="tag">Bedrock AgentCore</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-line-chart"></i></div><h3>Cloud FinOps</h3></div>
+                <div class="tags"><span class="tag">Spend Alerting</span><span class="tag">Cost Optimization</span><span class="tag">Budget Monitoring</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-sitemap"></i></div><h3>Cloud Networking</h3></div>
+                <div class="tags"><span class="tag">Cloud Interconnects</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-cogs"></i></div><h3>Configuration Management</h3></div>
+                <div class="tags"><span class="tag">Ansible</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-terminal"></i></div><h3>Programming &amp; Scripting</h3></div>
+                <div class="tags"><span class="tag">Python</span><span class="tag">Java</span><span class="tag">Bash</span><span class="tag">PowerShell</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-linux"></i></div><h3>Operating Systems</h3></div>
+                <div class="tags"><span class="tag">Linux</span></div>
+            </div>
+            <div class="card skill-card">
+                <div class="head"><div class="icon-box"><i class="fa fa-certificate"></i></div><h3>Certified</h3></div>
+                <div class="tags"><span class="tag">AWS Solutions Architect</span><span class="tag">AWS Developer</span><span class="tag">Scrum (SFPC)</span></div>
             </div>
         </div>
     </div>
 </section>
 
-
-
-<!--==========================================
-                  MODALS
-===========================================-->
-
-<!--MODAL ONE-->
-<div class="modal fade" id="myModal-1" tabindex="-1" role="dialog" aria-labelledby="myModalLabel-1">
-    <div class="modal-dialog modal-lg" role="document">
-        <div class="modal-content">
-            <!--MODAL HEADER-->
-            <div class="modal-header  text-center">
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-                <h4 class="modal-title" id="myModalLabel-1">EDUCATION AT X </h4>
-                <h6>
-                    <small>Jan 2014 - Mar 2015</small>
-                </h6>
-            </div>
-            <!--MODAL BODY-->
-            <div class="modal-body">
-                <p>
-                  
-                </p>
-            </div>
-            <!--MODAL FOOTER-->
-            <div class="modal-footer">
-                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!--MODAL TWO-->
-<div class="modal fade" id="myModal-2" tabindex="-1" role="dialog" aria-labelledby="myModalLabel-2">
-    <div class="modal-dialog modal-lg" role="document">
-        <div class="modal-content">
-            <!--MODAL HEADER-->
-            <div class="modal-header  text-center">
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-                <h4 class="modal-title" id="myModalLabel-2">DEUG en science mathématiques et application</h4>
-                <h6>
-                    <small>2014 - 2016</small>
-                </h6>
-            </div>
-            <!--MODAL BODY-->
-            <div class="modal-body">
-                <p>
-                    Formation en mathématiques (Analyse, Algèbre, Probabilités et statistiques ...) , informatique (Algorithme, language C, structure des données, base de données relationnelle...)
-                </p>
-            </div>
-            <!--MODAL FOOTER-->
-            <div class="modal-footer">
-                <button type="button" class="btn btn-default" data-dismiss="modal">Fermer</button>
-            </div>
-        </div>
-    </div>
-</div>
-
-
-<!--MODAL 9-->
-<div class="modal fade" id="myModal-9" tabindex="-1" role="dialog" aria-labelledby="myModalLabel-9">
-    <div class="modal-dialog modal-lg" role="document">
-        <div class="modal-content">
-            <!--MODAL HEADER-->
-            <div class="modal-header  text-center">
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-                <h4 class="modal-title" id="myModalLabel-2">DEdddn science mathématiques et application</h4>
-                <h6>
-                    <small>2016 - 2017</small>
-                </h6>
-            </div>
-            <!--MODAL BODY-->
-            <div class="modal-body">
-                <p>
-                    Formation en mathématiques appliqué (Analyse numérique,Programmation mathématique et recherche opérationnel, Probabilités et statistiques ...), et en informatique ( C, POO (C++& Java), simulation avec Matlab ...) .                </p>
-            </div>
-            <!--MODAL FOOTER-->
-            <div class="modal-footer">
-                <button type="button" class="btn btn-default" data-dismiss="modal">Fermer</button>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!--MODAL THREE-->
-<div class="modal fade" id="myModal-3" tabindex="-1" role="dialog" aria-labelledby="myModalLabel-3">
-    <div class="modal-dialog modal-lg" role="document">
-        <div class="modal-content">
-            <!--MODAL HEADER-->
-            <div class="modal-header  text-center">
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-                <h4 class="modal-title" id="myModalLabel-3">Baccalauréat En Sciences Mathématiques</h4>
-                <h6>
-                    <small>Jan 2014 - Mar 2015</small>
-                </h6>
-            </div>
-            <!--MODAL BODY-->
-            <div class="modal-body">
-                <p>
-                    Acquérir des connaissances scientifiques, des bases et des méthodes de démonstration et de vérification.
-                    Utiliser les connaissances et les pratiques théoriques et expérimentales dans différents domaines.
-                    Pourvoir poursuivre les études dans la plupart des domaines scientifiques ou technologiques et y participer avec efficacité et créativité.
-                    Utiliser les mathématiques entant que matière indépendante et comme un moyen utile.
-                    Utiliser les techniques de vérification, les outils d’expérimentation et les instruments de mesure avec efficacité.
-                    Communiquer à l’écrit et à l’orale en utilisant la démonstration et l’explication.
-                </p>
-            </div>
-            <!--MODAL FOOTER-->
-            <div class="modal-footer">
-                <button type="button" class="btn btn-default" data-dismiss="modal">Fermer</button>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!--MODAL FOUR-->
-<div class="modal fade" id="myModal-4" tabindex="-1" role="dialog" aria-labelledby="myModalLabel-4">
-    <div class="modal-dialog modal-lg" role="document">
-        <div class="modal-content">
-            <!--MODAL HEADER-->
-            <div class="modal-header  text-center">
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-                <h4 class="modal-title" id="myModalLabel-4"></h4>
-                <h6>
-                    <small>Jan 2014 - Mar 2015</small>
-                </h6>
-            </div>
-            <!--MODAL BODY-->
-            <div class="modal-body">
-                <p>
-                 
-                </p>
-            </div>
-            <!--MODAL FOOTER-->
-            <div class="modal-footer">
-                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!--MODAL FIVE-->
-<div class="modal fade" id="myModal-5" tabindex="-1" role="dialog" aria-labelledby="myModalLabel-5">
-    <div class="modal-dialog modal-lg" role="document">
-        <div class="modal-content">
-            <!--MODAL HEADER-->
-            <div class="modal-header  text-center">
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-                <h4 class="modal-title" id="myModalLabel-5"></h4>
-                <h6>
-                    <small>Jan 2014 - Mar 2015</small>
-                </h6>
-            </div>
-            <!--MODAL BODY-->
-            <div class="modal-body">
-                <p>
-                    
-                </p>
-            </div>
-            <!--MODAL FOOTER-->
-            <div class="modal-footer">
-                <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!--==========================================
-             BLOG
-===========================================-->
-<section id="blog" class="section">
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section">
     <div class="container">
-        <!-- SECTION TITLE -->
-        <div class="section-title">
-            <h4 class="text-uppercase text-center"><i class="title-icon fa fa-pencil-square"></i>RECENT PERSONAL PROJECTS</h4>
+        <div class="section-head reveal">
+            <span class="eyebrow">04 · Personal projects</span>
+            <h2>Things I've <span class="grad-text">built</span></h2>
+            <p>Side projects where I explore AI agents, serverless delivery and distributed systems.</p>
         </div>
-        <div id="blog-card" class="row">
-            <div class="col-md-12 col-sm-12">
-                <div class="card">
-                    <!--BLOG even-->
-                    <div class="blog even">
-                        <!--IMAGE-->
-                        <div class="image">
-                            <img alt="blog-image" src="images/actions.png"/>
-                            <div class="image-overlay"></div>
-                        </div>
-                        <!--DETAILS-->
-                        <div class="content">
-                            <ol class="breadcrumb">
-                                <li class="active"><a href="#">Github Actions</a></li>
-                                <li class="active"><a href="#">AWS Cloudformation</a></li>
-                                <li class="active"><a href="#">AWS lambda</a></li>
-                                <li class="active"><a href="#">AWS API Gateway</a></li>
-                            </ol>
-                            <h6>Serverless ReviewApp using Actions</h6>
-                            <p>
-                                This project aims to demonstrate the use of GitHub Actions to ensure seamless and independent deployment of your serverless application associated with your PR.
-                            </p>
-                            <a href="https://github.com/IsmailBarkani/Serverless-ReviewApp-Using-Actions">  <span class="fa fa-github"></span> Link to the project</a>
-                        </div>
-                    </div> 
-                    <!--BLOG even-->
-                     <div class="blog odd">
-                        <!--IMAGE-->
-                        <div class="image">
-                            <img alt="blog-image" src="images/k.png"/>
-                            <div class="image-overlay"></div>
-                        </div>
-                        <!--DETAILS-->
-                        <div class="content">
-                            <ol class="breadcrumb">
-                                <li class="active"><a href="#">Kubernetes</a></li>
-                                <li class="active"><a href="#">Docker</a></li>
-                                <li class="active"><a href="#">Terraform</a></li>
-                                <li class="active"><a href="#">AWS</a></li>
-                            </ol>
-                            <h6>Kubernetes on AWS - HardWay</h6>
-                            <p>
-                                Provisioning Kubernetes clusters on AWS with Terraform.
-                            </p>
-                            <a href="https://github.com/IsmailBarkani/kubernetes-on-AWS-HardWay">  <span class="fa fa-github"></span> Link to the project</a>
-                        </div>
-                    </div>
-                    <!--BLOG even-->
-                    <div class="blog even">
-                        <!--IMAGE-->
-                        <div class="image">
-                            <img alt="blog-image" src="images/terraform.png"/>
-                            <div class="image-overlay"></div>
-                        </div>
-                        <!--DETAILS-->
-                        <div class="content">
-                            <ol class="breadcrumb">
-                                <li class="active"><a href="#">Terraform</a></li>
-                                <li class="active"><a href="#">AWS</a></li>
-                            </ol>
-                            <h6>Terraform with AWS - examples of   use</h6>
-                            <p>
-                                Modeling and provisioning AWS Application Resources (Use Cases).
-                            </p>
-                            <a href="https://github.com/IsmailBarkani/Terraform-with-AWS-examples-of-use">  <span class="fa fa-github"></span> Link to the project</a>
-                        </div>
-                    </div>
-                    <div class="blog odd">
-                        <!--IMAGE-->
-                        <div class="image">
-                            <img alt="blog-image" src="images/p1.JPG"/>
-                            <div class="image-overlay"></div>
-                        </div>
-                        <!--DETAILS-->
-                        <div class="content">
-                            <ol class="breadcrumb">
-                                <li><a href="#">Java JEE</a></li>
-                                <li><a href="#">HTML5</a></li>
-                                <li class="active"><a href="#">Css</a></li>
-                                <li class="active"><a href="#">Bootstrap</a></li>
-                                <li class="active"><a href="#">JavaScript</a></li>
-                            </ol>
-                            <h6>Wasselni</h6>
-                            <p>
-                                Wasselni a platform connects drivers traveling with free seats and passengers going in the same direction.
-                            </p>
-                            <a href="https://github.com/ENSIAS-MEH/Wasselni--Platforme-de-covoiturage-JEE-">  <span class="fa fa-github"></span> Link to the project</a>
-                        </div>
-                    </div>
-                    <!--BLOG EVEN-->
-                    <div class="blog even">
-                        <!--IMAGE-->
-                        <div class="image">
-                            <img alt="blog-image" src="images/p3.JPG"/>
-                            <div class="image-overlay"></div>
-                        </div>
-                        <!--DETAILS-->
-                        <div class="content">
-                            <ol class="breadcrumb">
-                                <li><a href="#">Java</a></li>
-                                <li><a href="#">JavaFX</a></li>
-                                <li><a href="#">JDBC</a></li>
-                                <li><a href="#">MYSQL</a></li>
-                            </ol>
-                            <h6>Library management</h6>
-                            <p>
-                                Desktop application allowing the management of the library of the national higher school of computer science and systems analysis (ENSIAS).
-                            </p>
-                            <a href="https://github.com/IsmailBarkani/Gestion-d-une-bibliotheque">  <span class="fa fa-github"></span> Link to the project</a>
-                        </div>
-                    </div>
-                    <!--BLOG ODD-->
-                    <div class="blog odd">
-                        <!--IMAGE-->
-                        <div class="image">
-                            <img alt="blog-image" src="images/p2.JPG"/>
-                            <div class="image-overlay"></div>
-                        </div>
-                        <!--DETAILS-->
-                        <div class="content">
-                            <ol class="breadcrumb">
-                                <li><a href="#">Spring Boot</a></li>
-                                <li><a href="#">Spring Core</a></li>
-                                <li><a href="#">Spring Data</a></li>
-                                <li><a href="#">Spring Security</a></li>
-                                <li><a href="#">Junit</a></li>
-                            </ol>
-                            <h6>LogimaStore</h6>
-                            <p>
-                                Design and creation of an E-commerce web application (LogimaStore ).
-                            </p>
-                            <a href="https://github.com/IsmailBarkani/LogimaStore-Projet_Spring">  <span class="fa fa-github"></span> Link to the project</a>
-                        </div>
-                    </div>
 
-                    <!--BLOG EVEN-->
-                    <div class="blog even">
-                        <!--IMAGE-->
-                        <div class="image">
-                            <img alt="blog-image" src="images/p4.png"/>
-                            <div class="image-overlay"></div>
-                        </div>
-                        <!--DETAILS-->
-                        <div class="content">
-                            <ol class="breadcrumb">
-                                <li><a href="#">C</a></li>
-                                <li><a href="#">GTK+</a></li>
-                                <li><a href="#">PS CS6</a></li>
-                            </ol>
-                            <h6>Sudoku for kids</h6>
-                            <p>
-                                Sudoku is a game in the form of a grid whose goal is to fill it with a series of all diﬀerent numbers which are never found more than once on the same line, in the same column or in the same region, Since the game is intended for children, and to simplify, the form of sudoku will be a grid of 4 regions. </p>
-                            <a href="https://github.com/IsmailBarkani/Sudoku-pour-enfants">  <span class="fa fa-github"></span> Link to the project</a>
-                        </div>
-                    </div>
+        <div class="projects-grid" data-stagger="0.08">
+            <article class="card project featured">
+                <div class="project-media">
+                    <span class="project-label">Latest</span>
+                    <img src="images/1.jpg" alt="" loading="lazy">
                 </div>
-            </div>
+                <div class="project-body">
+                    <h3>AI Agent Builder &amp; Provisioning Platform</h3>
+                    <p>A platform to create, configure, provision and orchestrate AI agents, built on Strands Agents and Amazon Bedrock AgentCore and exposed through REST APIs.</p>
+                    <div class="tags"><span class="tag">Python</span><span class="tag">Strands Agents</span><span class="tag">Bedrock AgentCore</span><span class="tag">AWS</span><span class="tag">LLM APIs</span><span class="tag">Docker</span></div>
+                    <span class="project-link private"><i class="fa fa-lock"></i> Private project</span>
+                </div>
+            </article>
+
+            <article class="card project">
+                <div class="project-media"><img src="images/2.jpg" alt="" loading="lazy"></div>
+                <div class="project-body">
+                    <h3>Automating CI/CD for Serverless Applications</h3>
+                    <p>End-to-end CI/CD automation for serverless applications using AWS native developer tools.</p>
+                    <div class="tags"><span class="tag">CloudFormation</span><span class="tag">CodeBuild</span><span class="tag">CodePipeline</span><span class="tag">Docker</span></div>
+                    <span class="project-link private"><i class="fa fa-lock"></i> Private project</span>
+                </div>
+            </article>
+
+            <article class="card project">
+                <div class="project-media"><img src="images/actions.png" alt="" loading="lazy"></div>
+                <div class="project-body">
+                    <h3>Serverless ReviewApp Using Actions</h3>
+                    <p>GitHub Actions workflows that deploy an independent serverless review environment for every pull request.</p>
+                    <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">CloudFormation</span><span class="tag">Lambda</span><span class="tag">API Gateway</span></div>
+                    <a class="project-link" href="https://github.com/IsmailBarkani/Serverless-ReviewApp-Using-Actions" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="card project">
+                <div class="project-media"><img src="images/terraform.png" alt="" loading="lazy"></div>
+                <div class="project-body">
+                    <h3>Modeling &amp; Provisioning AWS Application Resources</h3>
+                    <p>Terraform use cases for modeling and provisioning containerized applications and their AWS resources.</p>
+                    <div class="tags"><span class="tag">Terraform</span><span class="tag">Docker</span><span class="tag">ALB</span><span class="tag">ECS</span><span class="tag">ECR</span><span class="tag">RDS</span><span class="tag">EBS</span></div>
+                    <a class="project-link" href="https://github.com/IsmailBarkani/Terraform-with-AWS-examples-of-use" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="card project">
+                <div class="project-media art" aria-hidden="true"><i class="fa fa-database"></i></div>
+                <div class="project-body">
+                    <h3>Distributed Systems for Data Processing (IMDb API)</h3>
+                    <p>A distributed data processing platform for the IMDb dataset with Kafka, Spark and Cassandra on Kubernetes, provisioned on AWS with Terraform.</p>
+                    <div class="tags"><span class="tag">Terraform</span><span class="tag">Kubernetes</span><span class="tag">Kafka</span><span class="tag">Spark</span><span class="tag">Cassandra</span><span class="tag">EC2 / ELB / ASG</span></div>
+                    <a class="project-link" href="https://github.com/IsmailBarkani" target="_blank" rel="noopener"><i class="fa fa-github"></i> View on GitHub <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+
+            <!-- Earlier projects (shown with "Show more") -->
+            <article class="card project extra">
+                <div class="project-media"><img src="images/k.png" alt="" loading="lazy"></div>
+                <div class="project-body">
+                    <h3>Kubernetes on AWS, the Hard Way</h3>
+                    <p>Provisioning Kubernetes clusters on AWS from scratch with Terraform.</p>
+                    <div class="tags"><span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Terraform</span><span class="tag">AWS</span></div>
+                    <a class="project-link" href="https://github.com/IsmailBarkani/kubernetes-on-AWS-HardWay" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="card project extra">
+                <div class="project-media"><img src="images/p2.JPG" alt="" loading="lazy"></div>
+                <div class="project-body">
+                    <h3>LogimaStore</h3>
+                    <p>Design and development of an e-commerce web application.</p>
+                    <div class="tags"><span class="tag">Spring Boot</span><span class="tag">Spring Data</span><span class="tag">Spring Security</span><span class="tag">JUnit</span></div>
+                    <a class="project-link" href="https://github.com/IsmailBarkani/LogimaStore-Projet_Spring" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="card project extra">
+                <div class="project-media"><img src="images/p1.JPG" alt="" loading="lazy"></div>
+                <div class="project-body">
+                    <h3>Wasselni</h3>
+                    <p>A carpooling platform connecting drivers who have free seats with passengers going the same way.</p>
+                    <div class="tags"><span class="tag">Java EE</span><span class="tag">HTML5</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">JavaScript</span></div>
+                    <a class="project-link" href="https://github.com/ENSIAS-MEH/Wasselni--Platforme-de-covoiturage-JEE-" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="card project extra">
+                <div class="project-media"><img src="images/p3.JPG" alt="" loading="lazy"></div>
+                <div class="project-body">
+                    <h3>Library Management</h3>
+                    <p>Desktop application for managing the ENSIAS library.</p>
+                    <div class="tags"><span class="tag">Java</span><span class="tag">JavaFX</span><span class="tag">JDBC</span><span class="tag">MySQL</span></div>
+                    <a class="project-link" href="https://github.com/IsmailBarkani/Gestion-d-une-bibliotheque" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <article class="card project extra">
+                <div class="project-media"><img src="images/p4.png" alt="" loading="lazy"></div>
+                <div class="project-body">
+                    <h3>Sudoku for Kids</h3>
+                    <p>A simplified four-region Sudoku game designed for children.</p>
+                    <div class="tags"><span class="tag">C</span><span class="tag">GTK+</span><span class="tag">Photoshop</span></div>
+                    <a class="project-link" href="https://github.com/IsmailBarkani/Sudoku-pour-enfants" target="_blank" rel="noopener"><i class="fa fa-github"></i> View source <i class="fa fa-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+
+        <div class="more-toggle reveal">
+            <button id="more-projects" class="btn btn-ghost">Show more projects <i class="fa fa-angle-down"></i></button>
         </div>
     </div>
 </section>
 
-<!--==========================================
-                  PORTFOLIOS
-===========================================-->
-<section id="portfolios" class="section">
+<!-- ============ EDUCATION & CERTIFICATIONS ============ -->
+<section id="education" class="section">
     <div class="container">
-        <!-- SECTION TITLE -->
-        <div class="section-title">
-            <h4 class="text-uppercase text-center"><i class="title-icon fa fa-heart"></i>Hobbies and Interests (Design)</h4>
+        <div class="section-head reveal">
+            <span class="eyebrow">05 · Education</span>
+            <h2>Education &amp; <span class="grad-text">certifications</span></h2>
         </div>
-        <div id="portfolios-card" class="row">
 
-            <!--OPTIONS-->
-            <ul class="nav nav-tabs">
-                <!--ALL CATEGORIES-->
-                <li class="active waves-effect list-shuffle"><a id="all-sample" class="active" href="#all" data-toggle="tab">Tous</a>
-                    <!--CATEGORIES-->
-                <li class="waves-effect list-shuffle"><a class="cate" href="#a" data-toggle="tab">Logos</a></li>
-                <li class="waves-effect list-shuffle"><a class="cate" href="#b" data-toggle="tab">Posters</a></li>
-            </ul>
-
-            <!--CATEGORIES CONTENT-->
-            <div class="tab-content">
-
-                <!--All CATEGORIES-->
-                <div id="all"></div>
-
-                <!--CATEGORY 1-->
-                <div id="a">
-
-                    <!--CATEGORY CONTENT ONE BIG-->
-                    <div class="col-md-4 col-sm-12 col-xs-12 grid big inLeft">
-                        <figure class="port-effect">
-                            <img src="images/logo1.png" class="img-responsive" alt="portfolio-demo"/>
-                            <figcaption>
-                                <a href="https://www.behance.net/gallery/10626301/Logo-Collection">Voire plus</a>
-                            </figcaption>
-                        </figure>
+        <div class="edu-layout">
+            <div class="edu-list" data-stagger="0.08">
+                <div class="card edu">
+                    <div class="icon-box"><i class="fa fa-graduation-cap"></i></div>
+                    <div>
+                        <h3>Master 2: Advanced Information Systems and Software Engineering (MoSIG)</h3>
+                        <div class="school">Grenoble INP - ENSIMAG</div>
+                        <div class="meta">2021 — 2022 · Grenoble, France</div>
                     </div>
-
-                    <!--CATEGORY CONTENT TWO SMALL-->
-                    <div class="col-md-4 col-sm-6 col-xs-12 grid inRight">
-                        <figure class="port-effect">
-                            <img src="images/logo2.png" class="img-responsive" alt="portfolio-demo"/>
-                            <figcaption>
-                                <a href="https://www.behance.net/gallery/10626301/Logo-Collection">Voire plus</a>
-                            </figcaption>
-                        </figure>
-                    </div>
-
-                    <!--CATEGORY CONTENT THREE SMALL-->
-                    <div class="col-md-4 col-sm-6 col-xs-12 grid inRight">
-                        <figure class="port-effect">
-                            <img src="images/logo3.png" class="img-responsive" alt="portfolio-demo"/>
-                            <figcaption>
-                                <a href="https://www.behance.net/gallery/10626301/Logo-Collection">Voire plus</a>
-                            </figcaption>
-                        </figure>
-                    </div>
-
                 </div>
-
-                <!--CATEGORY 2-->
-                <div id="b">
-
-                    <!--CATEGORY CONTENT ONE BIG-->
-                    <div class="col-md-4 col-sm-12 col-xs-12 grid big inRight">
-                        <figure class="port-effect">
-                            <img src="images/poster2.jpg" class="img-responsive" alt="portfolio-demo"/>
-                            <figcaption>
-                                <a href="https://www.behance.net/gallery/19435505/School-magazine-">View more</a>
-                            </figcaption>
-                        </figure>
+                <div class="card edu">
+                    <div class="icon-box"><i class="fa fa-graduation-cap"></i></div>
+                    <div>
+                        <h3>Engineering Degree: Information Systems Engineering</h3>
+                        <div class="school">Grenoble INP - ENSIMAG</div>
+                        <div class="meta">2020 — 2022 · Grenoble, France</div>
+                        <p>Dual-degree program with ENSIAS.</p>
                     </div>
-
-                    <!--CATEGORY CONTENT TWO SMALL-->
-                    <div class="col-md-4 col-sm-6 col-xs-12 grid inLeft">
-                        <figure class="port-effect">
-                            <img src="images/poster1.jpg" class="img-responsive" alt="portfolio-demo"/>
-                            <figcaption>
-                                <a href="https://www.behance.net/gallery/10602227/Celebration-With-Oncobe">View more</a>
-                            </figcaption>
-                        </figure>
+                </div>
+                <div class="card edu">
+                    <div class="icon-box"><i class="fa fa-graduation-cap"></i></div>
+                    <div>
+                        <h3>Engineering Degree: Software Engineering</h3>
+                        <div class="school">ENSIAS, National School of Computer Science and Systems Analysis</div>
+                        <div class="meta">2018 — 2020 · Rabat, Morocco</div>
+                        <p>With high honors, top of the class.</p>
                     </div>
-
-
-                    <!--CATEGORY CONTENT THREE SMALL-->
-                    <div class="col-md-4 col-sm-6 col-xs-12 grid inLeft">
-                        <figure class="port-effect">
-                            <img src="images/poster3.jpg" class="img-responsive" alt="portfolio-demo"/>
-                            <figcaption>
-                                <a href="https://www.behance.net/gallery/20033159/_">View more</a>
-                            </figcaption>
-                        </figure>
+                </div>
+                <div class="card edu">
+                    <div class="icon-box"><i class="fa fa-graduation-cap"></i></div>
+                    <div>
+                        <h3>Bachelor's Degree in Mathematical Sciences and Applications</h3>
+                        <div class="school">Faculty of Sciences of Oujda (Mohammed I University)</div>
+                        <div class="meta">2016 — 2017 · Oujda, Morocco</div>
+                        <p>With high honors, top of the class.</p>
                     </div>
-
-                    <!--CATEGORY CONTENT THREE SMALL-->
-                    <div class="col-md-4 col-sm-6 col-xs-12 grid inLeft">
-                        <figure class="port-effect">
-                            <img src="images/autre1.jpg" class="img-responsive" alt="portfolio-demo"/>
-                            <figcaption>
-                                <a href="https://www.behance.net/gallery/10644255/The-Small-Riyadh">View more</a>
-                            </figcaption>
-                        </figure>
-                    </div>
-
                 </div>
             </div>
-            <!--PORTFOLIOS ADD GALLERY BUTTON-->
-            <div class="row">
-                <div class="col-md-12 col-sm-12 col-xs-12">
-                    <button id="add-more" class="center-block btn-large waves-effect"><i id="port-add-icon" class="fa fa-plus"></i></button>
+
+            <aside>
+                <h3 class="side-title reveal"><i class="fa fa-certificate"></i> Certifications</h3>
+                <div class="cert-list" data-stagger="0.08">
+                    <a class="card cert" href="https://www.credly.com/badges/db944956-17a4-4ac9-a585-ff1e9dc377e7/public_url" target="_blank" rel="noopener">
+                        <span class="cert-icon"><i class="fa fa-amazon"></i></span>
+                        <div><h4>AWS Certified Solutions Architect – Associate</h4><span>Amazon Web Services · Credly</span></div>
+                        <i class="fa fa-external-link"></i>
+                    </a>
+                    <a class="card cert" href="https://www.credly.com/badges/acd3b021-943e-46c1-b23a-2e109614621c/public_url" target="_blank" rel="noopener">
+                        <span class="cert-icon"><i class="fa fa-amazon"></i></span>
+                        <div><h4>AWS Certified Developer – Associate</h4><span>Amazon Web Services · Credly</span></div>
+                        <i class="fa fa-external-link"></i>
+                    </a>
+                    <a class="card cert" href="https://www.credly.com/badges/df574de3-71af-41e6-b8e6-f13d1d486213/public_url" target="_blank" rel="noopener">
+                        <span class="cert-icon"><i class="fa fa-amazon"></i></span>
+                        <div><h4>AWS Certified Cloud Practitioner</h4><span>Amazon Web Services · Credly</span></div>
+                        <i class="fa fa-external-link"></i>
+                    </a>
+                    <a class="card cert" href="https://www.credly.com/badges/50be2ff1-38bc-4c83-b792-7b17332b605a/public_url" target="_blank" rel="noopener">
+                        <span class="cert-icon scrum"><i class="fa fa-refresh"></i></span>
+                        <div><h4>Scrum Foundation Professional Certificate (SFPC)</h4><span>CertiProf · Credly</span></div>
+                        <i class="fa fa-external-link"></i>
+                    </a>
                 </div>
-            </div>
+
+                <div class="card lang-card no-lift reveal">
+                    <h3 class="side-title"><i class="fa fa-language"></i> Languages</h3>
+                    <div class="lang"><div class="lang-row">Arabic <span>Native</span></div><div class="bar"><i style="--w:100%"></i></div></div>
+                    <div class="lang"><div class="lang-row">French <span>Proficient</span></div><div class="bar"><i style="--w:90%"></i></div></div>
+                    <div class="lang"><div class="lang-row">English <span>Proficient</span></div><div class="bar"><i style="--w:90%"></i></div></div>
+                </div>
+            </aside>
         </div>
     </div>
 </section>
 
-
-<!--==========================================
-                   INTEREST
-===========================================-->
-<section id="interest" class="section">
+<!-- ============ BEYOND WORK ============ -->
+<section id="beyond" class="section">
     <div class="container">
-        <!-- SECTION TITLE -->
-        <div class="section-title">
-            <h4 class="text-uppercase text-center"><i class="title-icon fa fa-heart"></i>Hobbies and Interests (Others)</h4>
+        <div class="section-head center reveal">
+            <span class="eyebrow">06 · Beyond work</span>
+            <h2>Design &amp; <span class="grad-text">interests</span></h2>
+            <p>Graphic design has long been a creative outlet for me. Here is a selection of logos and posters.</p>
         </div>
 
-        <div id="interest-card" class="card">
-            <!--INTEREST TEXT-->
-            <div class="card-content">
-                <p>
-                    Also, besides graphic desing, I love music, classical music is my favorite. I love watching football matches, films and series. I spend a lot of time traveling and photography, it keeps me fresh for the work environment.
-                </p>
-            </div>
+        <div class="filters reveal" role="group" aria-label="Filter designs">
+            <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" data-filter="logo" aria-pressed="false">Logos</button>
+            <button class="filter" data-filter="poster" aria-pressed="false">Posters</button>
+        </div>
 
-            <!--INTEREST ICONS-->
-            <div class="row no-gutters">
+        <div class="gallery" data-stagger="0.06">
+            <a class="shot" data-cat="logo" href="https://www.behance.net/gallery/10626301/Logo-Collection" target="_blank" rel="noopener">
+                <img src="images/logo1.png" alt="Logo design" loading="lazy"><figcaption>Logo collection <i class="fa fa-external-link"></i></figcaption>
+            </a>
+            <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/19435505/School-magazine-" target="_blank" rel="noopener">
+                <img src="images/poster2.jpg" alt="School magazine poster" loading="lazy"><figcaption>School magazine <i class="fa fa-external-link"></i></figcaption>
+            </a>
+            <a class="shot" data-cat="logo" href="https://www.behance.net/gallery/10626301/Logo-Collection" target="_blank" rel="noopener">
+                <img src="images/logo2.png" alt="Logo design" loading="lazy"><figcaption>Logo collection <i class="fa fa-external-link"></i></figcaption>
+            </a>
+            <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/10602227/Celebration-With-Oncobe" target="_blank" rel="noopener">
+                <img src="images/poster1.jpg" alt="Celebration poster" loading="lazy"><figcaption>Celebration with Oncobe <i class="fa fa-external-link"></i></figcaption>
+            </a>
+            <a class="shot" data-cat="logo" href="https://www.behance.net/gallery/10626301/Logo-Collection" target="_blank" rel="noopener">
+                <img src="images/logo3.png" alt="Logo design" loading="lazy"><figcaption>Logo collection <i class="fa fa-external-link"></i></figcaption>
+            </a>
+            <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/20033159/_" target="_blank" rel="noopener">
+                <img src="images/poster3.jpg" alt="Poster design" loading="lazy"><figcaption>Poster <i class="fa fa-external-link"></i></figcaption>
+            </a>
+            <a class="shot" data-cat="poster" href="https://www.behance.net/gallery/10644255/The-Small-Riyadh" target="_blank" rel="noopener">
+                <img src="images/autre1.jpg" alt="The Small Riyadh poster" loading="lazy"><figcaption>The Small Riyadh <i class="fa fa-external-link"></i></figcaption>
+            </a>
+        </div>
 
-                <!--INTEREST ICON ONE-->
-                <div class="col-md-2 col-sm-4 col-xs-6  box text-center">
-                    <div class="interest-icon">
-                        <i class="fa fa-music"></i>
-                        <span>Music</span>
-                    </div>
-                </div>
-                <!--INTEREST ICON TWO-->
-                <div class="col-md-2 col-sm-4 col-xs-6 box text-center">
-                    <div class="interest-icon-even">
-                        <i class="fa fa-gamepad"></i>
-                        <span>Games</span>
-                    </div>
-                </div>
-                <!--INTEREST ICON THREE-->
-                <div class="col-md-2 col-sm-4 col-xs-6 box text-center">
-                    <div class="interest-icon">
-                        <i class="fa fa-camera"></i>
-                        <span>Photographing</span>
-                    </div>
-                </div>
-                <!--INTEREST ICON FOUR-->
-                <div class="col-md-2 col-sm-4 col-xs-6 box text-center">
-                    <div class="interest-icon-even">
-                        <i class="fa fa-futbol-o"></i>
-                        <span>Football</span>
-                    </div>
-                </div>
-                <!--INTEREST ICON FIVE-->
-                <div class="col-md-2 col-sm-4 col-xs-6 box text-center">
-                    <div class="interest-icon">
-                        <i class="fa fa-plane"></i>
-                        <span>Traveling</span>
-                    </div>
-                </div>
-                <!--INTEREST ICON SIX-->
-                <div class="col-md-2 col-sm-4 col-xs-6 box text-center">
-                    <div class="interest-icon-even">
-                        <i class="fa fa-film"></i>
-                        <span>Movies</span>
-                    </div>
-                </div>
-
-            </div>
+        <div class="interests" data-stagger="0.08">
+            <div class="card interest"><div class="icon-box"><i class="fa fa-music"></i></div><h3>Music</h3><p>Classical is my favorite</p></div>
+            <div class="card interest"><div class="icon-box"><i class="fa fa-gamepad"></i></div><h3>Games</h3><p>Video games</p></div>
+            <div class="card interest"><div class="icon-box"><i class="fa fa-futbol-o"></i></div><h3>Football</h3><p>Watching matches</p></div>
+            <div class="card interest"><div class="icon-box"><i class="fa fa-film"></i></div><h3>Movies</h3><p>Films &amp; series</p></div>
         </div>
     </div>
 </section>
 
-
-<!--==========================================
-                  CONTACT
-===========================================-->
+<!-- ============ CONTACT ============ -->
 <section id="contact" class="section">
     <div class="container">
-        <!-- SECTION TITLE -->
-        <div class="section-title">
-            <h4 class="text-uppercase text-center"><i class="title-icon fa fa-envelope"></i>Contact</h4>
-        </div>
-        <div class="row">
-            
+        <div class="contact-panel reveal zoom">
+            <span class="eyebrow">07 · Contact</span>
+            <h2>Let's build something <span class="grad-text">reliable</span>.</h2>
+            <p>Feel free to reach out to collaborate on your projects or just to talk cloud, SRE and automation.</p>
 
-            <div class="col-md-12 col-sm-12 col-xs-12">
-                <!-- CONTACT MAP -->
-                <div id="map-card" class="card" style="text-align: center;">
-                    <!-- MAP -->
-                    <img src="./images/img.png" alt="">
+            <div class="contact-items" data-stagger="0.08">
+                <a class="card contact-item" href="mailto:barkaniismail1@gmail.com">
+                    <div class="icon-box"><i class="fa fa-envelope"></i></div>
+                    <div><small>Email</small><span>barkaniismail1@gmail.com</span></div>
+                </a>
+                <a class="card contact-item" href="tel:+33698617577">
+                    <div class="icon-box"><i class="fa fa-phone"></i></div>
+                    <div><small>Phone</small><span>+33 6 98 61 75 77</span></div>
+                </a>
+                <div class="card contact-item">
+                    <div class="icon-box"><i class="fa fa-map-marker"></i></div>
+                    <div><small>Location</small><span>Grenoble, France</span></div>
                 </div>
             </div>
 
-        </div>
-    </div>
-    <!--==========================================
-                   INTEREST
-===========================================-->
-<section id="interest" class="section">
-    <div class="container">
-      
-
-        <div id="interest-card" class="card">
-            <!--INTEREST TEXT-->
-            <div class="card-content">
-                <p>
-                    Feel free to contact me to collaborate on your projects
-                </p>
-            </div>
-
-            <!--INTEREST ICONS-->
-            <div class="row no-gutters">
-
-                <!--INTEREST ICON ONE-->
-                <div class="col-md-3 col-sm-4 col-xs-6  box text-center">
-                    <div class="interest-icon">
-                        <i class="fa fa-map-signs"></i>
-                        <span>Grenoble, France</span>
-                    </div>
-                </div>
-                <!--INTEREST ICON TWO-->
-                <div class="col-md-3 col-sm-4 col-xs-6 box text-center">
-                    <div class="interest-icon-even">
-                        <i class="fa fa-phone"></i>
-                        <span>+336 98 61 75 77</span>
-                    </div>
-                </div>
-                <!--INTEREST ICON THREE-->
-                <div class="col-md-3 col-sm-4 col-xs-6 box text-center">
-                    <div class="interest-icon">
-                        <i class="fa fa-envelope"></i>
-                        <span>barkaniismail1@gmail.com</span>
-                    </div>
-                </div>
-                <!--INTEREST ICON FOUR-->
-                <div class="col-md-3 col-sm-4 col-xs-6 box text-center">
-                    <div class="interest-icon-even">
-                        <i class="fa fa-skype"></i>
-                        <span>i.barkani@hotmail.com</span>
-                    </div>
-                </div>
-
+            <div class="socials">
+                <a href="https://www.linkedin.com/in/ismail-barkani" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                <a href="https://github.com/IsmailBarkani" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa fa-github"></i></a>
+                <a href="https://medium.com/@barkaniismail1_56446" target="_blank" rel="noopener" aria-label="Medium"><i class="fa fa-medium"></i></a>
+                <a href="https://twitter.com/IsmailBarkani" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
             </div>
         </div>
     </div>
 </section>
 
-
-<!--==========================================
-                  CONTACT
-===========================================-->
-</section>
-
-<!--SCROLL TO TOP-->
-<div id="scroll-top">
-    <div id="scrollup"><i class="fa fa-angle-up"></i></div>
-</div>
-
-<!--==========================================
-                      FOOTER
-===========================================-->
+</main>
 
 <footer>
     <div class="container">
-        <!--FOOTER DETAILS-->
-        <p class="text-center">
-           
-        </p>
+        <span>© <span id="year">2026</span> Ismail Barkani</span>
+        <span>Senior Site Reliability Engineer · <a href="#home">Back to top</a></span>
     </div>
 </footer>
 
-<!-- ================== SCRIPTS ================== -->
-<script src="javascript/jquery-2.1.3.min.js"></script>
-<script src="javascript/bootstrap.min.js"></script>
-<script src="javascript/materialize.min.js"></script>
-<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyD4GcEtALtu8SRMCUBu-aMitaMNmeb9KtA"></script>
-<script>
-    var map;
+<button id="to-top" aria-label="Back to top"><i class="fa fa-arrow-up"></i></button>
 
-    function initialize() {
-      var mapProp = {
-        center: new google.maps.LatLng(-5, 7.996), //**Change the co-ordinates as you want**
-        zoom: 13,
-        mapTypeId: google.maps.MapTypeId.ROADMAP
-      };
-      map = new google.maps.Map(document.getElementById("MyMap"), mapProp);
-    }
-    google.maps.event.addDomListener(window, 'load', initialize);
-  </script>
-<script src="javascript/markerwithlabel.min.js"></script>
-<script src="javascript/retina.min.js"></script>
-<script src="javascript/scrollreveal.min.js"></script>
-<script src="javascript/jquery.touchSwipe.min.js"></script>
-<script src="javascript/custom.js"></script>
-
-
+<script src="javascript/portfolio.js"></script>
 </body>
 </html>
