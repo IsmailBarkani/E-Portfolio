@@ -62,13 +62,14 @@
     <div class="bar-in">
         <a class="brand" href="#top">Ismail Barkani</a>
         <nav class="nav" id="nav" aria-label="Main">
+            <a href="#route">Route</a>
             <a href="#experience">Experience</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
             <a href="#design">Design</a>
             <a href="#education">Education</a>
             <a href="#contact">Contact</a>
-            <a class="nav-resume" href="i_barkani_resume.pdf" download>Resume (PDF)</a>
+            <a class="nav-resume" href="i_barkani_resume.pdf" download data-goatcounter-click="resume-menu" data-goatcounter-title="Resume download (menu)">Resume (PDF)</a>
         </nav>
         <div class="bar-tools">
             <button class="theme" type="button" aria-label="Switch to night map">
@@ -84,12 +85,7 @@
 <!-- ============ MAP SHEET ============ -->
 <section class="hero" id="top" aria-label="Introduction">
     <div class="sheet">
-        <svg class="map" viewBox="540 110 1060 760" preserveAspectRatio="xMaxYMid meet" role="group" aria-label="Career route map">
-            <defs>
-                <mask id="draw" maskUnits="userSpaceOnUse" x="-800" y="0" width="2500" height="1000">
-                    <path class="draw" pathLength="1" d="M760 760Q815 740 860 705L920 665Q1000 650 1070 615Q1030 590 990 555Q1070 530 1140 505Q1090 480 1050 445Q1130 420 1200 400Q1240 370 1270 330Q1295 300 1310 262L1330 215"/>
-                </mask>
-            </defs>
+        <svg class="map" viewBox="540 110 1060 760" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" focusable="false">
 
             <g aria-hidden="true">
                 <path class="forest" d="M640 1000V860C680 822 730 806 790 812C850 818 880 776 930 766C1010 750 1090 726 1170 706C1260 682 1330 696 1420 656C1500 621 1560 646 1600 636L1720 620V1000Z"/>
@@ -107,35 +103,6 @@
                 <text class="place" x="606" y="820">GRENOBLE</text>
                 <text class="peak" x="1028" y="136">Pt 2 045</text>
             </g>
-
-            <g class="trail" mask="url(#draw)" aria-hidden="true">
-                <path class="seg seg-grad" data-stage="grad" d="M760 760Q815 740 860 705"/>
-                <path class="seg seg-study" data-stage="study" d="M860 705L920 665"/>
-                <path class="seg seg-eviden" data-stage="eviden" d="M920 665Q1000 650 1070 615Q1030 590 990 555Q1070 530 1140 505Q1090 480 1050 445Q1130 420 1200 400"/>
-                <path class="seg seg-criteo" data-stage="criteo" d="M1200 400Q1240 370 1270 330Q1295 300 1310 262L1330 215"/>
-            </g>
-
-            <a class="wp" href="#stage-grad" data-stage="grad" aria-label="Graduation project at Eviden, March to September 2021">
-                <circle class="mk mk-open" cx="760" cy="760" r="10"/>
-                <text class="wp-name" x="784" y="774">Graduation project</text>
-                <text class="wp-sub" x="784" y="798">Eviden · Mar – Sep 2021</text>
-            </a>
-            <a class="wp" href="#education" data-stage="study" aria-label="Master's degree at Grenoble INP - ENSIMAG, 2021 to 2022">
-                <rect class="mk" x="851" y="696" width="18" height="18"/>
-                <text class="wp-name" x="944" y="712">Master, ENSIMAG</text>
-                <text class="wp-sub" x="944" y="736">2021 – 2022</text>
-            </a>
-            <a class="wp" href="#stage-eviden" data-stage="eviden" aria-label="DevOps Engineer at Eviden, March 2022 to September 2025">
-                <circle class="mk mk-fill" cx="920" cy="665" r="10"/>
-                <text class="wp-name" x="1092" y="632">Eviden<tspan class="wp-long"> · DevOps Engineer</tspan></text>
-                <text class="wp-sub" x="1092" y="656">Mar 2022 – Sep 2025 · 3 years 6 months</text>
-            </a>
-            <a class="wp wp-here" href="#stage-criteo" data-stage="criteo" aria-label="Senior Site Reliability Engineer at Criteo since September 2025, current position">
-                <path class="mk mk-summit" d="M1330 193L1352 231H1308Z"/>
-                <text class="wp-here-t" x="1294" y="200" text-anchor="end">You are here</text>
-                <text class="wp-name" x="1294" y="228" text-anchor="end">Criteo<tspan class="wp-long"> · Senior SRE</tspan></text>
-                <text class="wp-sub" x="1294" y="252" text-anchor="end">since Sep 2025</text>
-            </a>
         </svg>
 
         <div class="grid-lines" aria-hidden="true">
@@ -167,10 +134,17 @@
             </ol>
 
             <div class="actions">
-                <a class="btn btn-go" href="i_barkani_resume.pdf" download>Resume (PDF)</a>
-                <a class="btn" href="mailto:barkaniismail1@gmail.com">Email me</a>
+                <a class="btn btn-go" href="i_barkani_resume.pdf" download data-goatcounter-click="resume-top" data-goatcounter-title="Resume download (top of page)">Resume (PDF)</a>
+                <a class="btn" href="mailto:barkaniismail1@gmail.com" data-goatcounter-click="email-top" data-goatcounter-title="Email me (top of page)">Email me</a>
             </div>
         </div>
+
+        <figure class="portrait">
+            <img src="images/me_profile.jpg" width="800" height="800" alt="Ismail Barkani on stage holding a microphone, speaking to an audience" fetchpriority="high">
+            <figcaption>Speaking at Cloud Native AI, Paris, 2026</figcaption>
+        </figure>
+
+        <a class="follow" href="#route">Follow my route<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5v9M2 6.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
     </div>
 
     <div class="profile">
@@ -190,6 +164,70 @@
     </div>
 </section>
 
+<!-- ============ THE ROUTE: scroll-driven 3D map ============ -->
+<section class="route" id="route" aria-labelledby="route-h" data-terrain="javascript/route-data.js">
+    <div class="route-stage">
+        <canvas class="route-map" aria-hidden="true"></canvas>
+
+        <div class="route-marks" aria-hidden="true">
+            <span class="peak-name" data-x="-8" data-y="-11.37">Chamechaude<i>2,082 m</i></span>
+            <span class="peak-name" data-x="-19.69" data-y="4.08">Moucherotte<i>1,901 m</i></span>
+            <span class="peak-name" data-x="1.02" data-y="6.58">Croix de Chamrousse<i>2,253 m</i></span>
+            <span class="peak-name" data-x="7.68" data-y="1.87">Grand Pic de Belledonne<i>2,977 m</i></span>
+            <span class="peak-name" data-x="20" data-y="3.46">Pic de l’Étendard<i>3,464 m</i></span>
+            <span class="peak-name is-town" data-x="-13.02" data-y="-0.33">Grenoble</span>
+            <div class="flag flag-open"><div class="flag-in"><svg viewBox="0 0 96 132"><path class="pole" d="M4 2V130"/><path class="cloth" d="M4 6H88V50H4Z"/><text x="45" y="36" text-anchor="middle">2021</text></svg><b>Internship</b></div></div>
+            <div class="flag flag-ink"><div class="flag-in"><svg viewBox="0 0 96 132"><path class="pole" d="M4 2V130"/><path class="cloth" d="M4 6H88V50H4Z"/><text x="45" y="36" text-anchor="middle">2022</text></svg><b>Eviden</b></div></div>
+            <div class="flag flag-now"><div class="flag-in"><svg viewBox="0 0 96 132"><path class="pole" d="M4 2V130"/><path class="cloth" d="M4 6H88V50H4Z"/><text x="45" y="36" text-anchor="middle">2025</text></svg><b>Criteo</b></div></div>
+            <div class="flag flag-next"><div class="flag-in"><svg viewBox="0 0 96 132"><path class="pole" d="M4 2V130"/><path class="cloth" d="M4 6H88V50H4Z"/><text x="45" y="36" text-anchor="middle">?</text></svg><b>Next adventure?</b></div></div>
+        </div>
+
+        <header class="route-intro is-on">
+            <h2 id="route-h">The route so far</h2>
+            <p>Scroll to walk it. The mountains are the real ones around Grenoble; the route is my career, with a flag at every stop.</p>
+        </header>
+
+        <a class="route-skip" href="#about" data-goatcounter-click="route-skip" data-goatcounter-title="Skip the route">Skip the route</a>
+
+        <ol class="stops">
+            <li class="stop">
+                <h3>The internship</h3>
+                <p class="stop-when">Eviden, March to September 2021</p>
+                <p>My graduation project, and where the route starts. I took a monolithic application apart and moved it to serverless microservices, with CI/CD pipelines to deploy every one of them.</p>
+                <a href="#stage-grad">More about the project</a>
+            </li>
+            <li class="stop">
+                <h3>First job: DevOps Engineer</h3>
+                <p class="stop-when">Eviden, March 2022 to September 2025</p>
+                <p>The internship led back to Eviden, this time for three and a half years of serverless on AWS and GitOps. The alerting I built cut incident response times by <strong>60%</strong>, and automated tests cut bug detection time by <strong>30%</strong>.</p>
+                <a href="#stage-eviden">More about Eviden</a>
+            </li>
+            <li class="stop stop-now">
+                <h3>Senior SRE at Criteo</h3>
+                <p class="stop-when">September 2025 to today. You are here.</p>
+                <p>The highest point so far. I work on infrastructure across AWS, GCP, Azure and Nebius: production Kubernetes, GPUs for AI workloads, and the tooling that keeps cloud spend in check.</p>
+                <a href="#stage-criteo">More about Criteo</a>
+            </li>
+            <li class="stop stop-next">
+                <h3>Next adventure?</h3>
+                <p>The map goes on, and this flag has no name yet. Where should the route lead? You decide.</p>
+                <form class="next-form" data-to="barkaniismail1@gmail.com" action="mailto:barkaniismail1@gmail.com">
+                    <label for="next-stop">Name the next stop</label>
+                    <input id="next-stop" type="text" maxlength="48" autocomplete="off" placeholder="Type your idea">
+                    <div class="ideas">
+                        <button type="button" data-idea="Join our team">Join our team</button>
+                        <button type="button" data-idea="Speak at our event">Speak at our event</button>
+                        <button type="button" data-idea="Build something together">Build something together</button>
+                    </div>
+                    <button class="btn btn-go" type="submit" data-goatcounter-click="next-adventure-send" data-goatcounter-title="Next adventure: Send it to me">Send it to me</button>
+                </form>
+            </li>
+        </ol>
+
+        <p class="route-live" aria-hidden="true"><b class="route-date">Mar 2021</b><span class="route-alt">212 m</span></p>
+    </div>
+</section>
+
 <!-- ============ ABOUT ============ -->
 <section class="sec about" data-coord="45°11′N" id="about" aria-labelledby="about-h">
     <div class="sec-in">
@@ -200,10 +238,6 @@
                 <p>At <strong>Criteo</strong> I run multi-cloud infrastructure across AWS, GCP, Azure and Nebius: Terraform and Terragrunt modules, cloud interconnects, production Kubernetes, GPU capacity for AI workloads, and the FinOps tooling that keeps spend visible.</p>
                 <p>Before that I spent three and a half years at <strong>Eviden</strong> as a DevOps engineer, after a graduation project there that moved a monolith to serverless microservices. I studied software engineering at <strong>ENSIAS</strong> in Rabat and finished a dual degree at <strong>Grenoble INP - ENSIMAG</strong>.</p>
             </div>
-            <figure class="talk">
-                <img src="images/me_profile.jpg" width="800" height="800" alt="Ismail Barkani on stage holding a microphone, speaking to an audience" loading="lazy">
-                <figcaption>Speaking at Cloud Native AI, Paris, 2026</figcaption>
-            </figure>
         </div>
     </div>
 </section>
@@ -410,14 +444,14 @@
     <div class="sec-in">
         <h2 id="contact-h">Contact</h2>
         <div class="mail">
-            <a class="mail-a" href="mailto:barkaniismail1@gmail.com">barkaniismail1@gmail.com</a>
+            <a class="mail-a" href="mailto:barkaniismail1@gmail.com" data-goatcounter-click="email-contact" data-goatcounter-title="Email address (contact)">barkaniismail1@gmail.com</a>
             <button class="copy" type="button" data-copy="barkaniismail1@gmail.com" data-done="Copied">Copy address</button>
         </div>
         <dl class="contact-meta">
             <div><dt>Phone</dt><dd><a href="tel:+33698617577">+33 6 98 61 75 77</a></dd></div>
             <div><dt>Based in</dt><dd>Grenoble, France</dd></div>
             <div><dt>Profiles</dt><dd>
-                <a href="https://www.linkedin.com/in/ismail-barkani-63829b12b/" rel="noopener">LinkedIn</a>
+                <a href="https://www.linkedin.com/in/ismail-barkani-63829b12b/" rel="noopener" data-goatcounter-click="linkedin" data-goatcounter-title="LinkedIn">LinkedIn</a>
                 <a href="https://github.com/IsmailBarkani" rel="noopener">GitHub</a>
                 <a href="https://medium.com/@barkaniismail1_56446" rel="noopener">Medium</a>
                 <a href="https://twitter.com/IsmailBarkani" rel="noopener">Twitter</a>
@@ -431,10 +465,13 @@
 <footer class="foot">
     <div class="foot-in">
         <p>Map revised <time id="revised" datetime="2026-12">December 2026</time> · © Ismail Barkani</p>
+        <p class="credits">Terrain: <a href="https://registry.opendata.aws/terrain-tiles/" rel="noopener">Terrain Tiles</a>, produced using Copernicus EU-DEM data funded by the European Union. Rivers: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap</a> contributors.</p>
         <p><a href="#top">Back to top</a></p>
     </div>
 </footer>
 
 <script src="javascript/portfolio.js"></script>
+<script src="javascript/route.js"></script>
+<script data-goatcounter="https://ismailbarkani.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

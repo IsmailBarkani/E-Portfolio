@@ -134,7 +134,7 @@
     var map = document.querySelector(".map");
     var narrow = window.matchMedia("(max-width: 640px)");
     function frameMap() {
-        if (map) map.setAttribute("viewBox", narrow.matches ? "720 120 900 740" : "540 110 1060 760");
+        if (map) map.setAttribute("viewBox", narrow.matches ? "720 560 900 300" : "540 110 1060 760");
     }
     frameMap();
     if (narrow.addEventListener) narrow.addEventListener("change", frameMap);
